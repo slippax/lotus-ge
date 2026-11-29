@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:50:48.567948+00:00",
+  "updated": "2026-11-29T02:55:37.678242+00:00",
   "items": [
     {
       "ItemName": "Rune dart tip",
@@ -60,21 +60,6 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
       "PotentialProfit": 29713.0
-    },
-    {
-      "ItemName": "Runite bar",
-      "CurrentPrice": 12123,
-      "BuyLimit": 10000,
-      "FiveMinMean": 12120,
-      "HourlyMean": 12121,
-      "DailyMean": 12110,
-      "WeeklyMean": 12102,
-      "MonthlyMean": 12055,
-      "BullishConfluence": 4,
-      "BearishConfluence": 1,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 12123000.0
     },
     {
       "ItemName": "Amulet of glory(6)",
@@ -138,7 +123,7 @@
     },
     {
       "ItemName": "Seeking dragon arrow",
-      "CurrentPrice": 3049,
+      "CurrentPrice": 3039,
       "BuyLimit": 11000,
       "FiveMinMean": 3000,
       "HourlyMean": 2999,
@@ -149,7 +134,7 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 3353900.0
+      "PotentialProfit": 3342900.0
     },
     {
       "ItemName": "Antidote++(4)",
@@ -467,23 +452,23 @@
       "PotentialProfit": 399000.0
     },
     {
-      "ItemName": "Mithril dart tip",
-      "CurrentPrice": 110,
-      "BuyLimit": 20000,
-      "FiveMinMean": 108,
-      "HourlyMean": 102,
-      "DailyMean": 103,
-      "WeeklyMean": 102,
-      "MonthlyMean": 100,
+      "ItemName": "Astral rune",
+      "CurrentPrice": 150,
+      "BuyLimit": 25000,
+      "FiveMinMean": 149,
+      "HourlyMean": 149,
+      "DailyMean": 146,
+      "WeeklyMean": 145,
+      "MonthlyMean": 131,
       "BullishConfluence": 4,
-      "BearishConfluence": 1,
+      "BearishConfluence": 0,
       "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 220000.0
+      "VolumeConfirmation": "WEAK_VOLUME",
+      "PotentialProfit": 375000.0
     },
     {
       "ItemName": "Yew seed",
-      "CurrentPrice": 10766,
+      "CurrentPrice": 10746,
       "BuyLimit": 200,
       "FiveMinMean": 10587,
       "HourlyMean": 10672,
@@ -494,7 +479,7 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 215320.0
+      "PotentialProfit": 214920.0
     },
     {
       "ItemName": "Adamant cannonball",
@@ -617,8 +602,23 @@
       "PotentialProfit": 109200.0
     },
     {
+      "ItemName": "Ruby bolt tips",
+      "CurrentPrice": 92,
+      "BuyLimit": 11000,
+      "FiveMinMean": 88,
+      "HourlyMean": 89,
+      "DailyMean": 88,
+      "WeeklyMean": 86,
+      "MonthlyMean": 85,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "WEAK_VOLUME",
+      "PotentialProfit": 101200.0
+    },
+    {
       "ItemName": "Lava rune",
-      "CurrentPrice": 41,
+      "CurrentPrice": 40,
       "BuyLimit": 18000,
       "FiveMinMean": 39,
       "HourlyMean": 37,
@@ -629,7 +629,7 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "WEAK_VOLUME",
-      "PotentialProfit": 73800.0
+      "PotentialProfit": 72000.0
     },
     {
       "ItemName": "Vile ashes",
@@ -722,6 +722,21 @@
       "PotentialProfit": 8750.0
     },
     {
+      "ItemName": "Purple firelighter",
+      "CurrentPrice": 82,
+      "BuyLimit": 250,
+      "FiveMinMean": 81,
+      "HourlyMean": 81,
+      "DailyMean": 78,
+      "WeeklyMean": 73,
+      "MonthlyMean": 72,
+      "BullishConfluence": 4,
+      "BearishConfluence": 0,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 2050.0
+    },
+    {
       "ItemName": "Blue firelighter",
       "CurrentPrice": 66,
       "BuyLimit": 250,
@@ -735,21 +750,6 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
       "PotentialProfit": 1650.0
-    },
-    {
-      "ItemName": "Pie dish",
-      "CurrentPrice": 29,
-      "BuyLimit": 500,
-      "FiveMinMean": 28,
-      "HourlyMean": 28,
-      "DailyMean": 26,
-      "WeeklyMean": 17,
-      "MonthlyMean": 12,
-      "BullishConfluence": 4,
-      "BearishConfluence": 0,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 1450.0
     }
   ],
   "methodology": "VeryGranular_MultiTimeframeConfluence"
