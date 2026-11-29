@@ -1,12 +1,19 @@
 {
-  "updated": "2026-11-29T14:50:41.077548+00:00",
+  "updated": "2026-11-29T14:55:41.010093+00:00",
   "items": [
     {
       "ItemName": "Combat bracelet",
-      "LowPrice": 11588,
+      "LowPrice": 11645,
       "AvgLow": 12066,
       "BuyLimit": 10000,
-      "pctROI": 3.09
+      "pctROI": 2.58
+    },
+    {
+      "ItemName": "Divine magic potion(4)",
+      "LowPrice": 2250,
+      "AvgLow": 3730,
+      "BuyLimit": 2000,
+      "pctROI": 64.13
     },
     {
       "ItemName": "Teak repair kit",
@@ -14,13 +21,6 @@
       "AvgLow": 423,
       "BuyLimit": 13000,
       "pctROI": 109.5
-    },
-    {
-      "ItemName": "Chugging barrel (disassembled)",
-      "LowPrice": 6555555,
-      "AvgLow": 7171169,
-      "BuyLimit": 5,
-      "pctROI": 8.3
     },
     {
       "ItemName": "Ranging potion(2)",
@@ -51,13 +51,6 @@
       "pctROI": 41.3
     },
     {
-      "ItemName": "Falador teleport (tablet)",
-      "LowPrice": 390,
-      "AvgLow": 462,
-      "BuyLimit": 15000,
-      "pctROI": 17.44
-    },
-    {
       "ItemName": "Lassar teleport (tablet)",
       "LowPrice": 1000,
       "AvgLow": 1320,
@@ -70,6 +63,13 @@
       "AvgLow": 398362,
       "BuyLimit": 5,
       "pctROI": 86.91
+    },
+    {
+      "ItemName": "Dragon crossbow",
+      "LowPrice": 386000,
+      "AvgLow": 400036,
+      "BuyLimit": 70,
+      "pctROI": 2.6
     },
     {
       "ItemName": "Ruby dragon bolts",
@@ -100,18 +100,18 @@
       "pctROI": 12950.0
     },
     {
+      "ItemName": "Snapdragon seed",
+      "LowPrice": 33160,
+      "AvgLow": 35090,
+      "BuyLimit": 200,
+      "pctROI": 4.76
+    },
+    {
       "ItemName": "Black bead",
       "LowPrice": 25,
       "AvgLow": 856,
       "BuyLimit": 11000,
       "pctROI": 3292.0
-    },
-    {
-      "ItemName": "Abyssal dagger (p++)",
-      "LowPrice": 925213,
-      "AvgLow": 965969,
-      "BuyLimit": 8,
-      "pctROI": 3.36
     },
     {
       "ItemName": "Amethyst dart",
@@ -128,18 +128,18 @@
       "pctROI": 1072.73
     },
     {
-      "ItemName": "Dragon crossbow",
-      "LowPrice": 393210,
-      "AvgLow": 400036,
-      "BuyLimit": 70,
-      "pctROI": 0.72
-    },
-    {
       "ItemName": "Broad bolts",
       "LowPrice": 15,
       "AvgLow": 43,
       "BuyLimit": 7000,
       "pctROI": 186.67
+    },
+    {
+      "ItemName": "Bolt rack",
+      "LowPrice": 33,
+      "AvgLow": 50,
+      "BuyLimit": 11000,
+      "pctROI": 51.52
     },
     {
       "ItemName": "Saradomin coif",
@@ -149,20 +149,6 @@
       "pctROI": 459.8
     },
     {
-      "ItemName": "Dragon longsword",
-      "LowPrice": 56000,
-      "AvgLow": 58905,
-      "BuyLimit": 70,
-      "pctROI": 4.14
-    },
-    {
-      "ItemName": "Saradomin d'hide body",
-      "LowPrice": 50000,
-      "AvgLow": 67844,
-      "BuyLimit": 8,
-      "pctROI": 34.33
-    },
-    {
       "ItemName": "Elder chaos robe",
       "LowPrice": 175135,
       "AvgLow": 192159,
@@ -170,11 +156,18 @@
       "pctROI": 8.62
     },
     {
-      "ItemName": "Ancient platebody",
-      "LowPrice": 37550,
-      "AvgLow": 51986,
+      "ItemName": "Dragon dagger",
+      "LowPrice": 15300,
+      "AvgLow": 17099,
+      "BuyLimit": 70,
+      "pctROI": 10.65
+    },
+    {
+      "ItemName": "Saradomin d'hide body",
+      "LowPrice": 53157,
+      "AvgLow": 67844,
       "BuyLimit": 8,
-      "pctROI": 37.06
+      "pctROI": 26.35
     }
   ],
   "methodology": "VeryGranular"
