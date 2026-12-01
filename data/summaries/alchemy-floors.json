@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-01T19:20:51.241471+00:00",
+  "updated": "2026-12-01T19:25:57.012301+00:00",
   "items": [
-    {
-      "ItemName": "Fire battlestaff",
-      "LowPrice": 8700,
-      "PriceFloor": 8947.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.82
-    },
     {
       "ItemName": "Air battlestaff",
       "LowPrice": 8720,
@@ -24,13 +17,20 @@
     },
     {
       "ItemName": "Magic longbow",
-      "LowPrice": 1139,
+      "LowPrice": 1140,
       "PriceFloor": 1261.0,
       "BuyLimit": 18000,
-      "pctROI": 9.66
+      "pctROI": 9.56
     },
     {
       "ItemName": "Earth battlestaff",
+      "LowPrice": 8750,
+      "PriceFloor": 8947.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.23
+    },
+    {
+      "ItemName": "Fire battlestaff",
       "LowPrice": 8750,
       "PriceFloor": 8947.0,
       "BuyLimit": 18000,
@@ -73,17 +73,24 @@
     },
     {
       "ItemName": "Dragon javelin tips",
-      "LowPrice": 787,
+      "LowPrice": 798,
       "PriceFloor": 898.0,
       "BuyLimit": 10000,
-      "pctROI": 13.09
+      "pctROI": 11.53
     },
     {
       "ItemName": "Rune javelin tips",
-      "LowPrice": 455,
+      "LowPrice": 468,
       "PriceFloor": 542.0,
       "BuyLimit": 10000,
-      "pctROI": 18.02
+      "pctROI": 14.74
+    },
+    {
+      "ItemName": "Emerald necklace",
+      "LowPrice": 559,
+      "PriceFloor": 586.0,
+      "BuyLimit": 18000,
+      "pctROI": 3.94
     },
     {
       "ItemName": "Ruby necklace",
@@ -98,13 +105,6 @@
       "PriceFloor": 1403.0,
       "BuyLimit": 11000,
       "pctROI": 2.21
-    },
-    {
-      "ItemName": "Emerald necklace",
-      "LowPrice": 564,
-      "PriceFloor": 586.0,
-      "BuyLimit": 18000,
-      "pctROI": 3.01
     },
     {
       "ItemName": "Sapphire necklace",
@@ -140,13 +140,6 @@
       "PriceFloor": 334.0,
       "BuyLimit": 11000,
       "pctROI": 5.08
-    },
-    {
-      "ItemName": "Ascension bolts",
-      "LowPrice": 81,
-      "PriceFloor": 82.0,
-      "BuyLimit": 11000,
-      "pctROI": 1.23
     }
   ],
   "methodology": "VeryGranular"
