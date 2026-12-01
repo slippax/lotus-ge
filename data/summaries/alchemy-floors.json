@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:25:45.920233+00:00",
+  "updated": "2026-12-01T13:30:52.998384+00:00",
   "items": [
     {
       "ItemName": "Water battlestaff",
@@ -7,6 +7,13 @@
       "PriceFloor": 8947.0,
       "BuyLimit": 18000,
       "pctROI": 2.76
+    },
+    {
+      "ItemName": "Fire battlestaff",
+      "LowPrice": 8710,
+      "PriceFloor": 8947.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.7
     },
     {
       "ItemName": "Phoenix necklace",
@@ -21,20 +28,6 @@
       "PriceFloor": 1261.0,
       "BuyLimit": 18000,
       "pctROI": 9.27
-    },
-    {
-      "ItemName": "Fire battlestaff",
-      "LowPrice": 8761,
-      "PriceFloor": 8947.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.11
-    },
-    {
-      "ItemName": "Air battlestaff",
-      "LowPrice": 8770,
-      "PriceFloor": 8947.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.0
     },
     {
       "ItemName": "Mahogany repair kit",
@@ -87,10 +80,10 @@
     },
     {
       "ItemName": "Rune incendiary cannonball",
-      "LowPrice": 1355,
+      "LowPrice": 1351,
       "PriceFloor": 1403.0,
       "BuyLimit": 11000,
-      "pctROI": 2.51
+      "pctROI": 2.81
     },
     {
       "ItemName": "Ruby bracelet",
@@ -114,25 +107,18 @@
       "pctROI": 6.43
     },
     {
-      "ItemName": "Sapphire necklace",
-      "LowPrice": 349,
-      "PriceFloor": 364.0,
-      "BuyLimit": 18000,
-      "pctROI": 3.44
-    },
-    {
       "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 352,
+      "LowPrice": 348,
       "PriceFloor": 371.0,
       "BuyLimit": 11000,
-      "pctROI": 4.55
+      "pctROI": 5.75
     },
     {
-      "ItemName": "Ascension bolts",
-      "LowPrice": 81,
-      "PriceFloor": 82.0,
-      "BuyLimit": 11000,
-      "pctROI": 1.23
+      "ItemName": "Sapphire necklace",
+      "LowPrice": 350,
+      "PriceFloor": 364.0,
+      "BuyLimit": 18000,
+      "pctROI": 3.14
     }
   ],
   "methodology": "VeryGranular"
