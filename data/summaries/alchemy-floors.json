@@ -1,15 +1,22 @@
 {
-  "updated": "2026-12-02T04:40:45.729818+00:00",
+  "updated": "2026-12-02T04:45:43.083489+00:00",
   "items": [
     {
-      "ItemName": "Water battlestaff",
-      "LowPrice": 8622,
+      "ItemName": "Earth battlestaff",
+      "LowPrice": 8603,
       "PriceFloor": 8948.0,
       "BuyLimit": 18000,
-      "pctROI": 2.75
+      "pctROI": 2.98
     },
     {
-      "ItemName": "Earth battlestaff",
+      "ItemName": "Water battlestaff",
+      "LowPrice": 8623,
+      "PriceFloor": 8948.0,
+      "BuyLimit": 18000,
+      "pctROI": 2.74
+    },
+    {
+      "ItemName": "Air battlestaff",
       "LowPrice": 8730,
       "PriceFloor": 8948.0,
       "BuyLimit": 18000,
@@ -23,13 +30,6 @@
       "pctROI": 11.11
     },
     {
-      "ItemName": "Air battlestaff",
-      "LowPrice": 8750,
-      "PriceFloor": 8948.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.25
-    },
-    {
       "ItemName": "Amulet of glory(6)",
       "LowPrice": 9920,
       "PriceFloor": 10210.0,
@@ -38,10 +38,10 @@
     },
     {
       "ItemName": "Phoenix necklace",
-      "LowPrice": 1948,
+      "LowPrice": 1943,
       "PriceFloor": 2147.0,
       "BuyLimit": 10000,
-      "pctROI": 9.14
+      "pctROI": 9.42
     },
     {
       "ItemName": "Mahogany repair kit",
@@ -80,10 +80,10 @@
     },
     {
       "ItemName": "Dragon javelin tips",
-      "LowPrice": 788,
+      "LowPrice": 783,
       "PriceFloor": 899.0,
       "BuyLimit": 10000,
-      "pctROI": 13.07
+      "pctROI": 13.79
     },
     {
       "ItemName": "Rune javelin tips",
@@ -98,6 +98,13 @@
       "PriceFloor": 644.0,
       "BuyLimit": 10000,
       "pctROI": 10.76
+    },
+    {
+      "ItemName": "Dragonstone bolts (e)",
+      "LowPrice": 349,
+      "PriceFloor": 372.0,
+      "BuyLimit": 11000,
+      "pctROI": 5.73
     },
     {
       "ItemName": "Emerald bracelet",
@@ -128,18 +135,11 @@
       "pctROI": 2.55
     },
     {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 357,
-      "PriceFloor": 372.0,
-      "BuyLimit": 11000,
-      "pctROI": 3.36
-    },
-    {
       "ItemName": "Ascension bolts",
-      "LowPrice": 81,
+      "LowPrice": 80,
       "PriceFloor": 83.0,
       "BuyLimit": 11000,
-      "pctROI": 2.47
+      "pctROI": 3.75
     }
   ],
   "methodology": "VeryGranular"
