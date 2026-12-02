@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T03:50:42.792205+00:00",
+  "updated": "2026-12-02T03:55:43.322619+00:00",
   "items": [
     {
       "ItemName": "Water battlestaff",
@@ -10,10 +10,10 @@
     },
     {
       "ItemName": "Phoenix necklace",
-      "LowPrice": 1875,
+      "LowPrice": 1803,
       "PriceFloor": 2147.0,
       "BuyLimit": 10000,
-      "pctROI": 13.39
+      "pctROI": 17.91
     },
     {
       "ItemName": "Earth battlestaff",
@@ -37,6 +37,13 @@
       "pctROI": 2.0
     },
     {
+      "ItemName": "Air battlestaff",
+      "LowPrice": 8750,
+      "PriceFloor": 8948.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.25
+    },
+    {
       "ItemName": "Diamond bracelet",
       "LowPrice": 1829,
       "PriceFloor": 2013.0,
@@ -56,13 +63,6 @@
       "PriceFloor": 1404.0,
       "BuyLimit": 11000,
       "pctROI": 9.36
-    },
-    {
-      "ItemName": "Onyx bolts (e)",
-      "LowPrice": 8460,
-      "PriceFloor": 8651.0,
-      "BuyLimit": 11000,
-      "pctROI": 1.24
     },
     {
       "ItemName": "Onyx ascension bolts (e)",
@@ -87,10 +87,17 @@
     },
     {
       "ItemName": "Amethyst javelin tips",
-      "LowPrice": 588,
+      "LowPrice": 575,
       "PriceFloor": 644.0,
       "BuyLimit": 10000,
-      "pctROI": 8.5
+      "pctROI": 10.96
+    },
+    {
+      "ItemName": "Dragonstone bolts (e)",
+      "LowPrice": 348,
+      "PriceFloor": 372.0,
+      "BuyLimit": 11000,
+      "pctROI": 6.03
     },
     {
       "ItemName": "Emerald bracelet",
@@ -121,18 +128,11 @@
       "pctROI": 2.84
     },
     {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 356,
-      "PriceFloor": 372.0,
-      "BuyLimit": 11000,
-      "pctROI": 3.65
-    },
-    {
       "ItemName": "Ascension bolts",
-      "LowPrice": 80,
+      "LowPrice": 81,
       "PriceFloor": 83.0,
       "BuyLimit": 11000,
-      "pctROI": 3.75
+      "pctROI": 2.47
     }
   ],
   "methodology": "VeryGranular"
