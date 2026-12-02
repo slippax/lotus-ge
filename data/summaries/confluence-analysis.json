@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:46:18.479414+00:00",
+  "updated": "2026-12-02T16:47:40.144865+00:00",
   "items": [
     {
       "ItemName": "Toadflax",
@@ -62,21 +62,6 @@
       "PotentialProfit": 834900.0
     },
     {
-      "ItemName": "Teleport to house (tablet)",
-      "CurrentPrice": 518,
-      "BuyLimit": 15000,
-      "FiveMinMean": 516,
-      "HourlyMean": 515,
-      "DailyMean": 504,
-      "WeeklyMean": 490,
-      "MonthlyMean": 489,
-      "BullishConfluence": 5,
-      "BearishConfluence": 0,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_SUPPORTED",
-      "PotentialProfit": 777000.0
-    },
-    {
       "ItemName": "Uncut emerald",
       "CurrentPrice": 428,
       "BuyLimit": 10000,
@@ -135,6 +120,21 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "WEAK_VOLUME",
       "PotentialProfit": 104000.0
+    },
+    {
+      "ItemName": "Adamant platelegs",
+      "CurrentPrice": 3629,
+      "BuyLimit": 125,
+      "FiveMinMean": 3627,
+      "HourlyMean": 3597,
+      "DailyMean": 3545,
+      "WeeklyMean": 3502,
+      "MonthlyMean": 3470,
+      "BullishConfluence": 5,
+      "BearishConfluence": 0,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 45363.0
     },
     {
       "ItemName": "Papaya tree seed",
@@ -422,6 +422,21 @@
       "PotentialProfit": 2206100.0
     },
     {
+      "ItemName": "Prayer potion(4)",
+      "CurrentPrice": 8007,
+      "BuyLimit": 2000,
+      "FiveMinMean": 7972,
+      "HourlyMean": 7963,
+      "DailyMean": 7860,
+      "WeeklyMean": 7818,
+      "MonthlyMean": 7926,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 1601400.0
+    },
+    {
       "ItemName": "Magic seed",
       "CurrentPrice": 69054,
       "BuyLimit": 200,
@@ -498,7 +513,7 @@
     },
     {
       "ItemName": "Yew longbow",
-      "CurrentPrice": 537,
+      "CurrentPrice": 536,
       "BuyLimit": 18000,
       "FiveMinMean": 538,
       "HourlyMean": 537,
@@ -509,7 +524,7 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "WEAK_VOLUME",
-      "PotentialProfit": 966600.0
+      "PotentialProfit": 964800.0
     },
     {
       "ItemName": "Uncut ruby",
@@ -555,6 +570,21 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "WEAK_VOLUME",
       "PotentialProfit": 861000.0
+    },
+    {
+      "ItemName": "Teleport to house (tablet)",
+      "CurrentPrice": 516,
+      "BuyLimit": 15000,
+      "FiveMinMean": 516,
+      "HourlyMean": 515,
+      "DailyMean": 504,
+      "WeeklyMean": 490,
+      "MonthlyMean": 489,
+      "BullishConfluence": 4,
+      "BearishConfluence": 0,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_SUPPORTED",
+      "PotentialProfit": 774000.0
     },
     {
       "ItemName": "Blighted super restore(4)",
@@ -720,36 +750,6 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
       "PotentialProfit": 311100.0
-    },
-    {
-      "ItemName": "Adamantite ore",
-      "CurrentPrice": 630,
-      "BuyLimit": 4500,
-      "FiveMinMean": 633,
-      "HourlyMean": 630,
-      "DailyMean": 608,
-      "WeeklyMean": 569,
-      "MonthlyMean": 509,
-      "BullishConfluence": 4,
-      "BearishConfluence": 1,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "WEAK_VOLUME",
-      "PotentialProfit": 283500.0
-    },
-    {
-      "ItemName": "Fine fish offcuts",
-      "CurrentPrice": 346,
-      "BuyLimit": 8000,
-      "FiveMinMean": 330,
-      "HourlyMean": 330,
-      "DailyMean": 328,
-      "WeeklyMean": 280,
-      "MonthlyMean": 279,
-      "BullishConfluence": 4,
-      "BearishConfluence": 0,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 276800.0
     }
   ],
   "methodology": "VeryGranular_MultiTimeframeConfluence"
