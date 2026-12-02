@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T22:35:43.203608+00:00",
+  "updated": "2026-12-02T22:40:45.511884+00:00",
   "items": [
     {
       "ItemName": "Magic longbow",
@@ -16,6 +16,13 @@
       "pctROI": 1.25
     },
     {
+      "ItemName": "Earth battlestaff",
+      "LowPrice": 8750,
+      "PriceFloor": 8948.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.25
+    },
+    {
       "ItemName": "Water battlestaff",
       "LowPrice": 8750,
       "PriceFloor": 8948.0,
@@ -24,10 +31,10 @@
     },
     {
       "ItemName": "Phoenix necklace",
-      "LowPrice": 1949,
+      "LowPrice": 1953,
       "PriceFloor": 2147.0,
       "BuyLimit": 10000,
-      "pctROI": 9.08
+      "pctROI": 8.86
     },
     {
       "ItemName": "Mahogany repair kit",
@@ -37,13 +44,6 @@
       "pctROI": 12.3
     },
     {
-      "ItemName": "Amulet of glory(6)",
-      "LowPrice": 9937,
-      "PriceFloor": 10210.0,
-      "BuyLimit": 10000,
-      "pctROI": 1.72
-    },
-    {
       "ItemName": "Onyx ascension bolts (e)",
       "LowPrice": 9000,
       "PriceFloor": 9215.0,
@@ -51,11 +51,11 @@
       "pctROI": 1.37
     },
     {
-      "ItemName": "Dragon javelin tips",
-      "LowPrice": 796,
-      "PriceFloor": 899.0,
+      "ItemName": "Amulet of glory(6)",
+      "LowPrice": 9990,
+      "PriceFloor": 10210.0,
       "BuyLimit": 10000,
-      "pctROI": 11.93
+      "pctROI": 1.18
     },
     {
       "ItemName": "Rune javelin tips",
@@ -63,6 +63,13 @@
       "PriceFloor": 543.0,
       "BuyLimit": 10000,
       "pctROI": 20.63
+    },
+    {
+      "ItemName": "Dragon javelin tips",
+      "LowPrice": 804,
+      "PriceFloor": 899.0,
+      "BuyLimit": 10000,
+      "pctROI": 10.82
     },
     {
       "ItemName": "Diamond bracelet",
@@ -98,13 +105,6 @@
       "PriceFloor": 335.0,
       "BuyLimit": 11000,
       "pctROI": 3.75
-    },
-    {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 365,
-      "PriceFloor": 372.0,
-      "BuyLimit": 11000,
-      "pctROI": 1.1
     }
   ],
   "methodology": "VeryGranular"
