@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T19:50:45.251643+00:00",
+  "updated": "2026-12-02T19:55:44.649397+00:00",
   "items": [
     {
       "ItemName": "Magic longbow",
@@ -52,10 +52,17 @@
     },
     {
       "ItemName": "Ruby bracelet",
-      "LowPrice": 1095,
+      "LowPrice": 1093,
       "PriceFloor": 1121.0,
       "BuyLimit": 10000,
-      "pctROI": 1.37
+      "pctROI": 1.56
+    },
+    {
+      "ItemName": "Diamond ascension bolts",
+      "LowPrice": 319,
+      "PriceFloor": 334.0,
+      "BuyLimit": 11000,
+      "pctROI": 3.76
     },
     {
       "ItemName": "Dragonstone bolts (e)",
@@ -70,13 +77,6 @@
       "PriceFloor": 82.0,
       "BuyLimit": 11000,
       "pctROI": 7.89
-    },
-    {
-      "ItemName": "Diamond ascension bolts",
-      "LowPrice": 325,
-      "PriceFloor": 334.0,
-      "BuyLimit": 11000,
-      "pctROI": 1.85
     }
   ],
   "methodology": "VeryGranular"
