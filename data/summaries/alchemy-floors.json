@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T06:35:41.814494+00:00",
+  "updated": "2026-12-02T06:40:44.942292+00:00",
   "items": [
     {
       "ItemName": "Magic longbow",
@@ -51,13 +51,6 @@
       "pctROI": 7.09
     },
     {
-      "ItemName": "Rune incendiary cannonball",
-      "LowPrice": 1271,
-      "PriceFloor": 1404.0,
-      "BuyLimit": 11000,
-      "pctROI": 9.36
-    },
-    {
       "ItemName": "Amethyst javelin tips",
       "LowPrice": 568,
       "PriceFloor": 644.0,
@@ -65,18 +58,25 @@
       "pctROI": 12.32
     },
     {
-      "ItemName": "Dragon javelin tips",
-      "LowPrice": 821,
-      "PriceFloor": 899.0,
-      "BuyLimit": 10000,
-      "pctROI": 8.53
-    },
-    {
       "ItemName": "Rune javelin tips",
       "LowPrice": 468,
       "PriceFloor": 543.0,
       "BuyLimit": 10000,
       "pctROI": 14.96
+    },
+    {
+      "ItemName": "Dragon javelin tips",
+      "LowPrice": 825,
+      "PriceFloor": 899.0,
+      "BuyLimit": 10000,
+      "pctROI": 8.0
+    },
+    {
+      "ItemName": "Rune incendiary cannonball",
+      "LowPrice": 1351,
+      "PriceFloor": 1404.0,
+      "BuyLimit": 11000,
+      "pctROI": 2.89
     },
     {
       "ItemName": "Emerald bracelet",
@@ -87,10 +87,10 @@
     },
     {
       "ItemName": "Ruby bracelet",
-      "LowPrice": 1090,
+      "LowPrice": 1091,
       "PriceFloor": 1122.0,
       "BuyLimit": 10000,
-      "pctROI": 1.93
+      "pctROI": 1.83
     },
     {
       "ItemName": "Diamond ascension bolts",
@@ -98,6 +98,13 @@
       "PriceFloor": 335.0,
       "BuyLimit": 11000,
       "pctROI": 5.4
+    },
+    {
+      "ItemName": "Ascension bolts",
+      "LowPrice": 81,
+      "PriceFloor": 83.0,
+      "BuyLimit": 11000,
+      "pctROI": 2.47
     }
   ],
   "methodology": "VeryGranular"
