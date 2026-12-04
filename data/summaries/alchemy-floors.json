@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:40:46.103969+00:00",
+  "updated": "2026-12-04T02:45:42.038431+00:00",
   "items": [
     {
       "ItemName": "Fire battlestaff",
@@ -10,10 +10,17 @@
     },
     {
       "ItemName": "Magic longbow",
-      "LowPrice": 1132,
+      "LowPrice": 1133,
       "PriceFloor": 1262.0,
       "BuyLimit": 18000,
-      "pctROI": 10.42
+      "pctROI": 10.33
+    },
+    {
+      "ItemName": "Mahogany repair kit",
+      "LowPrice": 1071,
+      "PriceFloor": 1226.0,
+      "BuyLimit": 13000,
+      "pctROI": 13.35
     },
     {
       "ItemName": "Yew shield",
@@ -21,13 +28,6 @@
       "PriceFloor": 121.0,
       "BuyLimit": 18000,
       "pctROI": 471.43
-    },
-    {
-      "ItemName": "Mahogany repair kit",
-      "LowPrice": 1081,
-      "PriceFloor": 1226.0,
-      "BuyLimit": 13000,
-      "pctROI": 12.3
     },
     {
       "ItemName": "Phoenix necklace",
@@ -45,24 +45,24 @@
     },
     {
       "ItemName": "Dragon javelin tips",
-      "LowPrice": 764,
+      "LowPrice": 789,
       "PriceFloor": 899.0,
       "BuyLimit": 10000,
-      "pctROI": 16.62
+      "pctROI": 12.93
     },
     {
       "ItemName": "Rune javelin tips",
-      "LowPrice": 459,
+      "LowPrice": 440,
       "PriceFloor": 543.0,
       "BuyLimit": 10000,
-      "pctROI": 17.21
+      "pctROI": 22.27
     },
     {
       "ItemName": "Amethyst javelin tips",
-      "LowPrice": 585,
+      "LowPrice": 566,
       "PriceFloor": 644.0,
       "BuyLimit": 10000,
-      "pctROI": 9.06
+      "pctROI": 12.72
     },
     {
       "ItemName": "Ruby bracelet",
@@ -70,6 +70,13 @@
       "PriceFloor": 1122.0,
       "BuyLimit": 10000,
       "pctROI": 2.97
+    },
+    {
+      "ItemName": "Sapphire necklace",
+      "LowPrice": 346,
+      "PriceFloor": 365.0,
+      "BuyLimit": 18000,
+      "pctROI": 4.62
     },
     {
       "ItemName": "Ruby necklace",
@@ -84,13 +91,6 @@
       "PriceFloor": 335.0,
       "BuyLimit": 11000,
       "pctROI": 3.75
-    },
-    {
-      "ItemName": "Sapphire necklace",
-      "LowPrice": 356,
-      "PriceFloor": 365.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.69
     }
   ],
   "methodology": "VeryGranular"
