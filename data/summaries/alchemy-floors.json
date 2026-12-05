@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:20:44.861133+00:00",
+  "updated": "2026-12-05T23:25:41.368909+00:00",
   "items": [
     {
       "ItemName": "Fire battlestaff",
@@ -7,6 +7,13 @@
       "PriceFloor": 8955.0,
       "BuyLimit": 18000,
       "pctROI": 1.67
+    },
+    {
+      "ItemName": "Air battlestaff",
+      "LowPrice": 8750,
+      "PriceFloor": 8955.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.33
     },
     {
       "ItemName": "Magic longbow",
@@ -23,18 +30,18 @@
       "pctROI": 8.91
     },
     {
-      "ItemName": "Air battlestaff",
-      "LowPrice": 8763,
-      "PriceFloor": 8955.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.18
-    },
-    {
       "ItemName": "Mahogany repair kit",
-      "LowPrice": 1107,
+      "LowPrice": 1101,
       "PriceFloor": 1233.0,
       "BuyLimit": 13000,
-      "pctROI": 10.3
+      "pctROI": 10.9
+    },
+    {
+      "ItemName": "Onyx bolts (e)",
+      "LowPrice": 8450,
+      "PriceFloor": 8658.0,
+      "BuyLimit": 11000,
+      "pctROI": 1.44
     },
     {
       "ItemName": "Amulet of glory(6)",
@@ -42,20 +49,6 @@
       "PriceFloor": 10217.0,
       "BuyLimit": 10000,
       "pctROI": 1.28
-    },
-    {
-      "ItemName": "Onyx bolts (e)",
-      "LowPrice": 8459,
-      "PriceFloor": 8658.0,
-      "BuyLimit": 11000,
-      "pctROI": 1.34
-    },
-    {
-      "ItemName": "Diamond bracelet",
-      "LowPrice": 1877,
-      "PriceFloor": 2020.0,
-      "BuyLimit": 10000,
-      "pctROI": 6.55
     },
     {
       "ItemName": "Dragon javelin tips",
@@ -66,17 +59,24 @@
     },
     {
       "ItemName": "Rune javelin tips",
-      "LowPrice": 449,
+      "LowPrice": 447,
       "PriceFloor": 550.0,
       "BuyLimit": 10000,
-      "pctROI": 21.38
+      "pctROI": 21.92
+    },
+    {
+      "ItemName": "Diamond bracelet",
+      "LowPrice": 1914,
+      "PriceFloor": 2020.0,
+      "BuyLimit": 10000,
+      "pctROI": 4.49
     },
     {
       "ItemName": "Diamond necklace",
-      "LowPrice": 1860,
+      "LowPrice": 1870,
       "PriceFloor": 1931.0,
       "BuyLimit": 18000,
-      "pctROI": 2.8
+      "pctROI": 2.25
     },
     {
       "ItemName": "Diamond amulet (u)",
@@ -100,11 +100,18 @@
       "pctROI": 8.22
     },
     {
+      "ItemName": "Ruby necklace",
+      "LowPrice": 1004,
+      "PriceFloor": 1040.0,
+      "BuyLimit": 18000,
+      "pctROI": 2.59
+    },
+    {
       "ItemName": "Sapphire necklace",
-      "LowPrice": 345,
+      "LowPrice": 343,
       "PriceFloor": 372.0,
       "BuyLimit": 18000,
-      "pctROI": 6.96
+      "pctROI": 7.58
     },
     {
       "ItemName": "Emerald necklace",
