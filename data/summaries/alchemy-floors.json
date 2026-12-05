@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:20:47.585493+00:00",
+  "updated": "2026-12-05T12:25:43.288660+00:00",
   "items": [
     {
       "ItemName": "Camphor repair kit",
@@ -16,11 +16,18 @@
       "pctROI": 2.17
     },
     {
+      "ItemName": "Water battlestaff",
+      "LowPrice": 8755,
+      "PriceFloor": 8955.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.27
+    },
+    {
       "ItemName": "Magic longbow",
-      "LowPrice": 1153,
+      "LowPrice": 1151,
       "PriceFloor": 1269.0,
       "BuyLimit": 18000,
-      "pctROI": 9.02
+      "pctROI": 9.21
     },
     {
       "ItemName": "Air battlestaff",
@@ -51,18 +58,18 @@
       "pctROI": 6.5
     },
     {
-      "ItemName": "Dragon javelin tips",
-      "LowPrice": 775,
-      "PriceFloor": 906.0,
-      "BuyLimit": 10000,
-      "pctROI": 15.74
-    },
-    {
       "ItemName": "Rune javelin tips",
       "LowPrice": 437,
       "PriceFloor": 550.0,
       "BuyLimit": 10000,
       "pctROI": 24.71
+    },
+    {
+      "ItemName": "Dragon javelin tips",
+      "LowPrice": 790,
+      "PriceFloor": 906.0,
+      "BuyLimit": 10000,
+      "pctROI": 13.54
     },
     {
       "ItemName": "Amethyst javelin tips",
@@ -87,10 +94,17 @@
     },
     {
       "ItemName": "Emerald necklace",
-      "LowPrice": 562,
+      "LowPrice": 554,
       "PriceFloor": 594.0,
       "BuyLimit": 18000,
-      "pctROI": 4.8
+      "pctROI": 6.32
+    },
+    {
+      "ItemName": "Diamond necklace",
+      "LowPrice": 1891,
+      "PriceFloor": 1931.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.11
     },
     {
       "ItemName": "Ruby necklace",
@@ -129,10 +143,10 @@
     },
     {
       "ItemName": "Ascension bolts",
-      "LowPrice": 89,
+      "LowPrice": 88,
       "PriceFloor": 90.0,
       "BuyLimit": 11000,
-      "pctROI": 1.12
+      "pctROI": 2.27
     }
   ],
   "methodology": "VeryGranular"
