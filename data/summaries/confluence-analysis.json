@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T05:05:42.687332+00:00",
+  "updated": "2026-12-06T05:10:50.259778+00:00",
   "items": [
     {
       "ItemName": "Guthixian temple teleport",
@@ -17,8 +17,23 @@
       "PotentialProfit": 7335000.0
     },
     {
+      "ItemName": "Purple sweets",
+      "CurrentPrice": 4160,
+      "BuyLimit": 10000,
+      "FiveMinMean": 4144,
+      "HourlyMean": 4074,
+      "DailyMean": 4069,
+      "WeeklyMean": 4067,
+      "MonthlyMean": 4020,
+      "BullishConfluence": 5,
+      "BearishConfluence": 0,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 4160000.0
+    },
+    {
       "ItemName": "Bastion potion(4)",
-      "CurrentPrice": 15074,
+      "CurrentPrice": 15102,
       "BuyLimit": 2000,
       "FiveMinMean": 15052,
       "HourlyMean": 14603,
@@ -29,26 +44,11 @@
       "BearishConfluence": 0,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "WEAK_VOLUME",
-      "PotentialProfit": 3014800.0
-    },
-    {
-      "ItemName": "Adamant scimitar",
-      "CurrentPrice": 1875,
-      "BuyLimit": 125,
-      "FiveMinMean": 1729,
-      "HourlyMean": 1641,
-      "DailyMean": 1545,
-      "WeeklyMean": 1365,
-      "MonthlyMean": 1348,
-      "BullishConfluence": 5,
-      "BearishConfluence": 0,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 23438.0
+      "PotentialProfit": 3020400.0
     },
     {
       "ItemName": "Mystic fire staff",
-      "CurrentPrice": 24890,
+      "CurrentPrice": 24800,
       "BuyLimit": 18000,
       "FiveMinMean": 24890,
       "HourlyMean": 24879,
@@ -56,10 +56,10 @@
       "WeeklyMean": 24828,
       "MonthlyMean": 24807,
       "BullishConfluence": 4,
-      "BearishConfluence": 0,
+      "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "WEAK_VOLUME",
-      "PotentialProfit": 44802000.0
+      "PotentialProfit": 44640000.0
     },
     {
       "ItemName": "Zul-andra teleport",
@@ -92,6 +92,21 @@
       "PotentialProfit": 9680000.0
     },
     {
+      "ItemName": "Gourmet impling jar",
+      "CurrentPrice": 5286,
+      "BuyLimit": 18000,
+      "FiveMinMean": 5281,
+      "HourlyMean": 5275,
+      "DailyMean": 5527,
+      "WeeklyMean": 5183,
+      "MonthlyMean": 4712,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 9514800.0
+    },
+    {
       "ItemName": "Black dragon leather",
       "CurrentPrice": 3803,
       "BuyLimit": 11000,
@@ -105,21 +120,6 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "WEAK_VOLUME",
       "PotentialProfit": 4183300.0
-    },
-    {
-      "ItemName": "Purple sweets",
-      "CurrentPrice": 4144,
-      "BuyLimit": 10000,
-      "FiveMinMean": 4144,
-      "HourlyMean": 4074,
-      "DailyMean": 4069,
-      "WeeklyMean": 4067,
-      "MonthlyMean": 4020,
-      "BullishConfluence": 4,
-      "BearishConfluence": 0,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 4144000.0
     },
     {
       "ItemName": "Cupronickel bar",
@@ -228,7 +228,7 @@
     },
     {
       "ItemName": "Dragonfruit tree seed",
-      "CurrentPrice": 135705,
+      "CurrentPrice": 135750,
       "BuyLimit": 200,
       "FiveMinMean": 135703,
       "HourlyMean": 135704,
@@ -239,7 +239,37 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "WEAK_VOLUME",
-      "PotentialProfit": 2714100.0
+      "PotentialProfit": 2715000.0
+    },
+    {
+      "ItemName": "Toadflax",
+      "CurrentPrice": 2046,
+      "BuyLimit": 13000,
+      "FiveMinMean": 2044,
+      "HourlyMean": 2038,
+      "DailyMean": 2077,
+      "WeeklyMean": 1959,
+      "MonthlyMean": 1851,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "WEAK_VOLUME",
+      "PotentialProfit": 2659800.0
+    },
+    {
+      "ItemName": "Grimy toadflax",
+      "CurrentPrice": 1927,
+      "BuyLimit": 13000,
+      "FiveMinMean": 1906,
+      "HourlyMean": 1897,
+      "DailyMean": 1921,
+      "WeeklyMean": 1799,
+      "MonthlyMean": 1708,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "WEAK_VOLUME",
+      "PotentialProfit": 2505100.0
     },
     {
       "ItemName": "Toadflax potion (unf)",
@@ -258,7 +288,7 @@
     },
     {
       "ItemName": "Grimy avantoe",
-      "CurrentPrice": 1719,
+      "CurrentPrice": 1742,
       "BuyLimit": 13000,
       "FiveMinMean": 1717,
       "HourlyMean": 1721,
@@ -269,7 +299,37 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 2234700.0
+      "PotentialProfit": 2264600.0
+    },
+    {
+      "ItemName": "Magic longbow",
+      "CurrentPrice": 1160,
+      "BuyLimit": 18000,
+      "FiveMinMean": 1142,
+      "HourlyMean": 1140,
+      "DailyMean": 1149,
+      "WeeklyMean": 1132,
+      "MonthlyMean": 1102,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 2088000.0
+    },
+    {
+      "ItemName": "Green dragonhide",
+      "CurrentPrice": 1472,
+      "BuyLimit": 13000,
+      "FiveMinMean": 1412,
+      "HourlyMean": 1399,
+      "DailyMean": 1408,
+      "WeeklyMean": 1405,
+      "MonthlyMean": 1372,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 1913600.0
     },
     {
       "ItemName": "Air orb",
@@ -287,21 +347,6 @@
       "PotentialProfit": 1898600.0
     },
     {
-      "ItemName": "Rainbow crab paste",
-      "CurrentPrice": 1309,
-      "BuyLimit": 13000,
-      "FiveMinMean": 1309,
-      "HourlyMean": 1307,
-      "DailyMean": 1258,
-      "WeeklyMean": 1232,
-      "MonthlyMean": 1068,
-      "BullishConfluence": 4,
-      "BearishConfluence": 0,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 1701700.0
-    },
-    {
       "ItemName": "Lantadyme potion (unf)",
       "CurrentPrice": 1700,
       "BuyLimit": 10000,
@@ -315,6 +360,21 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "WEAK_VOLUME",
       "PotentialProfit": 1700000.0
+    },
+    {
+      "ItemName": "Rainbow crab paste",
+      "CurrentPrice": 1307,
+      "BuyLimit": 13000,
+      "FiveMinMean": 1309,
+      "HourlyMean": 1307,
+      "DailyMean": 1258,
+      "WeeklyMean": 1232,
+      "MonthlyMean": 1068,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 1699100.0
     },
     {
       "ItemName": "Body talisman",
@@ -332,8 +392,38 @@
       "PotentialProfit": 1538900.0
     },
     {
+      "ItemName": "Divine ranging potion(4)",
+      "CurrentPrice": 7390,
+      "BuyLimit": 2000,
+      "FiveMinMean": 7345,
+      "HourlyMean": 7289,
+      "DailyMean": 7424,
+      "WeeklyMean": 7101,
+      "MonthlyMean": 6956,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 1478000.0
+    },
+    {
+      "ItemName": "Ring of dueling(8)",
+      "CurrentPrice": 912,
+      "BuyLimit": 15000,
+      "FiveMinMean": 908,
+      "HourlyMean": 913,
+      "DailyMean": 902,
+      "WeeklyMean": 787,
+      "MonthlyMean": 785,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "WEAK_VOLUME",
+      "PotentialProfit": 1368000.0
+    },
+    {
       "ItemName": "Grimy lantadyme",
-      "CurrentPrice": 1133,
+      "CurrentPrice": 1122,
       "BuyLimit": 11000,
       "FiveMinMean": 1133,
       "HourlyMean": 1132,
@@ -341,10 +431,10 @@
       "WeeklyMean": 1109,
       "MonthlyMean": 984,
       "BullishConfluence": 4,
-      "BearishConfluence": 0,
+      "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 1246300.0
+      "PotentialProfit": 1234200.0
     },
     {
       "ItemName": "Manta ray",
@@ -362,8 +452,23 @@
       "PotentialProfit": 1079000.0
     },
     {
+      "ItemName": "Revenant cave teleport",
+      "CurrentPrice": 714,
+      "BuyLimit": 15000,
+      "FiveMinMean": 695,
+      "HourlyMean": 673,
+      "DailyMean": 691,
+      "WeeklyMean": 618,
+      "MonthlyMean": 491,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "WEAK_VOLUME",
+      "PotentialProfit": 1071000.0
+    },
+    {
       "ItemName": "Ruby",
-      "CurrentPrice": 811,
+      "CurrentPrice": 806,
       "BuyLimit": 13000,
       "FiveMinMean": 802,
       "HourlyMean": 795,
@@ -374,7 +479,7 @@
       "BearishConfluence": 0,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 1054300.0
+      "PotentialProfit": 1047800.0
     },
     {
       "ItemName": "Dragon dart",
@@ -422,6 +527,36 @@
       "PotentialProfit": 902800.0
     },
     {
+      "ItemName": "Sea turtle",
+      "CurrentPrice": 866,
+      "BuyLimit": 10000,
+      "FiveMinMean": 833,
+      "HourlyMean": 842,
+      "DailyMean": 804,
+      "WeeklyMean": 785,
+      "MonthlyMean": 779,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 866000.0
+    },
+    {
+      "ItemName": "Divine super attack potion(4)",
+      "CurrentPrice": 4329,
+      "BuyLimit": 2000,
+      "FiveMinMean": 4123,
+      "HourlyMean": 4057,
+      "DailyMean": 4149,
+      "WeeklyMean": 3668,
+      "MonthlyMean": 3489,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 865800.0
+    },
+    {
       "ItemName": "Saradomin brew(3)",
       "CurrentPrice": 4150,
       "BuyLimit": 2000,
@@ -438,7 +573,7 @@
     },
     {
       "ItemName": "Magic logs",
-      "CurrentPrice": 662,
+      "CurrentPrice": 658,
       "BuyLimit": 12000,
       "FiveMinMean": 666,
       "HourlyMean": 660,
@@ -449,7 +584,22 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 794400.0
+      "PotentialProfit": 789600.0
+    },
+    {
+      "ItemName": "Shark",
+      "CurrentPrice": 755,
+      "BuyLimit": 10000,
+      "FiveMinMean": 746,
+      "HourlyMean": 743,
+      "DailyMean": 757,
+      "WeeklyMean": 733,
+      "MonthlyMean": 728,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 755000.0
     },
     {
       "ItemName": "Anti-venom+(1)",
@@ -468,7 +618,7 @@
     },
     {
       "ItemName": "Tarromin",
-      "CurrentPrice": 465,
+      "CurrentPrice": 495,
       "BuyLimit": 13000,
       "FiveMinMean": 464,
       "HourlyMean": 455,
@@ -479,26 +629,11 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 604500.0
-    },
-    {
-      "ItemName": "Revenant ether",
-      "CurrentPrice": 174,
-      "BuyLimit": 30000,
-      "FiveMinMean": 173,
-      "HourlyMean": 172,
-      "DailyMean": 171,
-      "WeeklyMean": 171,
-      "MonthlyMean": 170,
-      "BullishConfluence": 4,
-      "BearishConfluence": 0,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 522000.0
+      "PotentialProfit": 643500.0
     },
     {
       "ItemName": "Emerald",
-      "CurrentPrice": 390,
+      "CurrentPrice": 392,
       "BuyLimit": 13000,
       "FiveMinMean": 384,
       "HourlyMean": 383,
@@ -509,7 +644,7 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 507000.0
+      "PotentialProfit": 509600.0
     },
     {
       "ItemName": "Maple longbow",
@@ -527,6 +662,21 @@
       "PotentialProfit": 482400.0
     },
     {
+      "ItemName": "Harralander",
+      "CurrentPrice": 310,
+      "BuyLimit": 13000,
+      "FiveMinMean": 309,
+      "HourlyMean": 308,
+      "DailyMean": 304,
+      "WeeklyMean": 330,
+      "MonthlyMean": 277,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "WEAK_VOLUME",
+      "PotentialProfit": 403000.0
+    },
+    {
       "ItemName": "Super energy(3)",
       "CurrentPrice": 1925,
       "BuyLimit": 2000,
@@ -542,8 +692,23 @@
       "PotentialProfit": 385000.0
     },
     {
+      "ItemName": "Dragonstone bolt tips",
+      "CurrentPrice": 330,
+      "BuyLimit": 11000,
+      "FiveMinMean": 319,
+      "HourlyMean": 306,
+      "DailyMean": 300,
+      "WeeklyMean": 293,
+      "MonthlyMean": 295,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 363000.0
+    },
+    {
       "ItemName": "Zombie pirate key",
-      "CurrentPrice": 14433,
+      "CurrentPrice": 14500,
       "BuyLimit": 250,
       "FiveMinMean": 14195,
       "HourlyMean": 14183,
@@ -554,7 +719,7 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "WEAK_VOLUME",
-      "PotentialProfit": 360825.0
+      "PotentialProfit": 362500.0
     },
     {
       "ItemName": "Jerboa tail",
@@ -585,171 +750,6 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "WEAK_VOLUME",
       "PotentialProfit": 277200.0
-    },
-    {
-      "ItemName": "Opal",
-      "CurrentPrice": 201,
-      "BuyLimit": 13000,
-      "FiveMinMean": 210,
-      "HourlyMean": 201,
-      "DailyMean": 190,
-      "WeeklyMean": 163,
-      "MonthlyMean": 162,
-      "BullishConfluence": 4,
-      "BearishConfluence": 1,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "WEAK_VOLUME",
-      "PotentialProfit": 261300.0
-    },
-    {
-      "ItemName": "Sapphire",
-      "CurrentPrice": 188,
-      "BuyLimit": 13000,
-      "FiveMinMean": 186,
-      "HourlyMean": 191,
-      "DailyMean": 186,
-      "WeeklyMean": 175,
-      "MonthlyMean": 155,
-      "BullishConfluence": 4,
-      "BearishConfluence": 1,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 244400.0
-    },
-    {
-      "ItemName": "Red spiders' eggs",
-      "CurrentPrice": 144,
-      "BuyLimit": 13000,
-      "FiveMinMean": 140,
-      "HourlyMean": 138,
-      "DailyMean": 136,
-      "WeeklyMean": 137,
-      "MonthlyMean": 134,
-      "BullishConfluence": 4,
-      "BearishConfluence": 1,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "WEAK_VOLUME",
-      "PotentialProfit": 187200.0
-    },
-    {
-      "ItemName": "Diamond bolts (e)",
-      "CurrentPrice": 124,
-      "BuyLimit": 11000,
-      "FiveMinMean": 124,
-      "HourlyMean": 118,
-      "DailyMean": 116,
-      "WeeklyMean": 115,
-      "MonthlyMean": 111,
-      "BullishConfluence": 4,
-      "BearishConfluence": 0,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 136400.0
-    },
-    {
-      "ItemName": "Silver bar",
-      "CurrentPrice": 103,
-      "BuyLimit": 10000,
-      "FiveMinMean": 101,
-      "HourlyMean": 101,
-      "DailyMean": 100,
-      "WeeklyMean": 97,
-      "MonthlyMean": 96,
-      "BullishConfluence": 4,
-      "BearishConfluence": 0,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 103000.0
-    },
-    {
-      "ItemName": "Maple longbow (u)",
-      "CurrentPrice": 97,
-      "BuyLimit": 10000,
-      "FiveMinMean": 97,
-      "HourlyMean": 96,
-      "DailyMean": 95,
-      "WeeklyMean": 92,
-      "MonthlyMean": 70,
-      "BullishConfluence": 4,
-      "BearishConfluence": 0,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "WEAK_VOLUME",
-      "PotentialProfit": 97000.0
-    },
-    {
-      "ItemName": "Blighted manta ray",
-      "CurrentPrice": 94,
-      "BuyLimit": 10000,
-      "FiveMinMean": 94,
-      "HourlyMean": 91,
-      "DailyMean": 85,
-      "WeeklyMean": 83,
-      "MonthlyMean": 82,
-      "BullishConfluence": 4,
-      "BearishConfluence": 0,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 94000.0
-    },
-    {
-      "ItemName": "Maple seed",
-      "CurrentPrice": 2370,
-      "BuyLimit": 200,
-      "FiveMinMean": 2347,
-      "HourlyMean": 2340,
-      "DailyMean": 2317,
-      "WeeklyMean": 2221,
-      "MonthlyMean": 2242,
-      "BullishConfluence": 4,
-      "BearishConfluence": 1,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 47400.0
-    },
-    {
-      "ItemName": "Extended antifire(3)",
-      "CurrentPrice": 230,
-      "BuyLimit": 2000,
-      "FiveMinMean": 229,
-      "HourlyMean": 228,
-      "DailyMean": 210,
-      "WeeklyMean": 210,
-      "MonthlyMean": 171,
-      "BullishConfluence": 4,
-      "BearishConfluence": 0,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 46000.0
-    },
-    {
-      "ItemName": "Adamant battleaxe",
-      "CurrentPrice": 2219,
-      "BuyLimit": 125,
-      "FiveMinMean": 2218,
-      "HourlyMean": 2198,
-      "DailyMean": 2152,
-      "WeeklyMean": 2277,
-      "MonthlyMean": 2248,
-      "BullishConfluence": 4,
-      "BearishConfluence": 1,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 27738.0
-    },
-    {
-      "ItemName": "Calquat sapling",
-      "CurrentPrice": 1000,
-      "BuyLimit": 200,
-      "FiveMinMean": 1002,
-      "HourlyMean": 1001,
-      "DailyMean": 984,
-      "WeeklyMean": 963,
-      "MonthlyMean": 937,
-      "BullishConfluence": 4,
-      "BearishConfluence": 1,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_SUPPORTED",
-      "PotentialProfit": 20000.0
     }
   ],
   "methodology": "VeryGranular_MultiTimeframeConfluence"
