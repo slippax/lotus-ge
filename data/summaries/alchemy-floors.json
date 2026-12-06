@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T08:15:46.529606+00:00",
+  "updated": "2026-12-06T08:20:47.404891+00:00",
   "items": [
     {
       "ItemName": "Water battlestaff",
@@ -44,6 +44,13 @@
       "pctROI": 1.31
     },
     {
+      "ItemName": "Onyx bolts (e)",
+      "LowPrice": 8420,
+      "PriceFloor": 8657.0,
+      "BuyLimit": 11000,
+      "pctROI": 1.79
+    },
+    {
       "ItemName": "Camphor repair kit",
       "LowPrice": 1681,
       "PriceFloor": 1826.0,
@@ -56,13 +63,6 @@
       "PriceFloor": 1232.0,
       "BuyLimit": 13000,
       "pctROI": 11.42
-    },
-    {
-      "ItemName": "Onyx bolts (e)",
-      "LowPrice": 8440,
-      "PriceFloor": 8657.0,
-      "BuyLimit": 11000,
-      "pctROI": 1.55
     },
     {
       "ItemName": "Onyx ascension bolts (e)",
@@ -163,18 +163,18 @@
       "pctROI": 1.18
     },
     {
-      "ItemName": "Ascension bolts",
-      "LowPrice": 79,
-      "PriceFloor": 89.0,
-      "BuyLimit": 11000,
-      "pctROI": 12.66
-    },
-    {
       "ItemName": "Diamond ascension bolts",
-      "LowPrice": 329,
+      "LowPrice": 321,
       "PriceFloor": 341.0,
       "BuyLimit": 11000,
-      "pctROI": 2.74
+      "pctROI": 5.3
+    },
+    {
+      "ItemName": "Ascension bolts",
+      "LowPrice": 81,
+      "PriceFloor": 89.0,
+      "BuyLimit": 11000,
+      "pctROI": 9.88
     }
   ],
   "methodology": "VeryGranular"
