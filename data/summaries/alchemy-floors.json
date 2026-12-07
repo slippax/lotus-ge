@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T06:30:46.241211+00:00",
+  "updated": "2026-12-07T06:35:40.645655+00:00",
   "items": [
     {
       "ItemName": "Earth battlestaff",
@@ -114,6 +114,13 @@
       "pctROI": 300.0
     },
     {
+      "ItemName": "Ruby necklace",
+      "LowPrice": 1013,
+      "PriceFloor": 1035.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.18
+    },
+    {
       "ItemName": "Dragonstone bolts (e)",
       "LowPrice": 352,
       "PriceFloor": 374.0,
@@ -121,18 +128,18 @@
       "pctROI": 5.4
     },
     {
-      "ItemName": "Ascension bolts",
-      "LowPrice": 70,
-      "PriceFloor": 85.0,
-      "BuyLimit": 11000,
-      "pctROI": 21.43
-    },
-    {
       "ItemName": "Sapphire necklace",
       "LowPrice": 355,
       "PriceFloor": 367.0,
       "BuyLimit": 18000,
       "pctROI": 2.54
+    },
+    {
+      "ItemName": "Ascension bolts",
+      "LowPrice": 73,
+      "PriceFloor": 85.0,
+      "BuyLimit": 11000,
+      "pctROI": 16.44
     }
   ],
   "methodology": "VeryGranular"
