@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-07T15:45:50.697249+00:00",
+  "updated": "2026-12-07T15:50:51.696286+00:00",
   "items": [
+    {
+      "ItemName": "Fire battlestaff",
+      "LowPrice": 8600,
+      "PriceFloor": 8949.0,
+      "BuyLimit": 18000,
+      "pctROI": 3.02
+    },
     {
       "ItemName": "Camphor repair kit",
       "LowPrice": 1645,
@@ -44,13 +51,6 @@
       "pctROI": 6.23
     },
     {
-      "ItemName": "Dragon javelin tips",
-      "LowPrice": 778,
-      "PriceFloor": 900.0,
-      "BuyLimit": 10000,
-      "pctROI": 14.52
-    },
-    {
       "ItemName": "Amethyst javelin tips",
       "LowPrice": 540,
       "PriceFloor": 645.0,
@@ -65,6 +65,13 @@
       "pctROI": 1.0
     },
     {
+      "ItemName": "Dragon javelin tips",
+      "LowPrice": 800,
+      "PriceFloor": 900.0,
+      "BuyLimit": 10000,
+      "pctROI": 11.38
+    },
+    {
       "ItemName": "Diamond necklace",
       "LowPrice": 1865,
       "PriceFloor": 1925.0,
@@ -73,17 +80,10 @@
     },
     {
       "ItemName": "Rune javelin tips",
-      "LowPrice": 469,
+      "LowPrice": 489,
       "PriceFloor": 544.0,
       "BuyLimit": 10000,
-      "pctROI": 14.93
-    },
-    {
-      "ItemName": "Emerald necklace",
-      "LowPrice": 573,
-      "PriceFloor": 588.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.75
+      "pctROI": 10.22
     },
     {
       "ItemName": "Ruby bracelet",
@@ -93,18 +93,25 @@
       "pctROI": 1.55
     },
     {
+      "ItemName": "Emerald necklace",
+      "LowPrice": 574,
+      "PriceFloor": 588.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.57
+    },
+    {
+      "ItemName": "Diamond ascension bolts",
+      "LowPrice": 325,
+      "PriceFloor": 336.0,
+      "BuyLimit": 11000,
+      "pctROI": 2.46
+    },
+    {
       "ItemName": "Ascension bolts",
       "LowPrice": 77,
       "PriceFloor": 84.0,
       "BuyLimit": 11000,
       "pctROI": 9.09
-    },
-    {
-      "ItemName": "Diamond ascension bolts",
-      "LowPrice": 327,
-      "PriceFloor": 336.0,
-      "BuyLimit": 11000,
-      "pctROI": 1.83
     }
   ],
   "methodology": "VeryGranular"
