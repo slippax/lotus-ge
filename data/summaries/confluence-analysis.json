@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T09:41:00.307646+00:00",
+  "updated": "2026-12-08T09:45:50.045145+00:00",
   "items": [
     {
       "ItemName": "Mystic fire staff",
@@ -107,6 +107,21 @@
       "PotentialProfit": 176000.0
     },
     {
+      "ItemName": "Beer",
+      "CurrentPrice": 85,
+      "BuyLimit": 2000,
+      "FiveMinMean": 80,
+      "HourlyMean": 79,
+      "DailyMean": 77,
+      "WeeklyMean": 73,
+      "MonthlyMean": 70,
+      "BullishConfluence": 5,
+      "BearishConfluence": 0,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 17000.0
+    },
+    {
       "ItemName": "Runite bar",
       "CurrentPrice": 12138,
       "BuyLimit": 10000,
@@ -123,7 +138,7 @@
     },
     {
       "ItemName": "Onyx bolts",
-      "CurrentPrice": 8523,
+      "CurrentPrice": 8887,
       "BuyLimit": 11000,
       "FiveMinMean": 8512,
       "HourlyMean": 8451,
@@ -134,7 +149,7 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 9375300.0
+      "PotentialProfit": 9775700.0
     },
     {
       "ItemName": "Ensouled dragon head",
@@ -735,21 +750,6 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "WEAK_VOLUME",
       "PotentialProfit": 226800.0
-    },
-    {
-      "ItemName": "Atlatl dart",
-      "CurrentPrice": 177,
-      "BuyLimit": 11000,
-      "FiveMinMean": 176,
-      "HourlyMean": 175,
-      "DailyMean": 164,
-      "WeeklyMean": 154,
-      "MonthlyMean": 161,
-      "BullishConfluence": 4,
-      "BearishConfluence": 1,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 194700.0
     }
   ],
   "methodology": "VeryGranular_MultiTimeframeConfluence"
