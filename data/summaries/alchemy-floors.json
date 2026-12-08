@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-08T16:30:51.560461+00:00",
+  "updated": "2026-12-08T16:35:45.973095+00:00",
   "items": [
-    {
-      "ItemName": "Earth battlestaff",
-      "LowPrice": 8725,
-      "PriceFloor": 8951.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.57
-    },
     {
       "ItemName": "Fire battlestaff",
       "LowPrice": 8745,
@@ -24,10 +17,17 @@
     },
     {
       "ItemName": "Mahogany repair kit",
-      "LowPrice": 1139,
+      "LowPrice": 1129,
       "PriceFloor": 1229.0,
       "BuyLimit": 13000,
-      "pctROI": 6.85
+      "pctROI": 7.79
+    },
+    {
+      "ItemName": "Binding necklace",
+      "LowPrice": 475,
+      "PriceFloor": 590.0,
+      "BuyLimit": 10000,
+      "pctROI": 23.16
     },
     {
       "ItemName": "Magic longbow",
@@ -52,10 +52,10 @@
     },
     {
       "ItemName": "Rune javelin tips",
-      "LowPrice": 476,
+      "LowPrice": 484,
       "PriceFloor": 546.0,
       "BuyLimit": 10000,
-      "pctROI": 13.66
+      "pctROI": 11.78
     },
     {
       "ItemName": "Rune incendiary cannonball",
@@ -65,25 +65,25 @@
       "pctROI": 2.96
     },
     {
+      "ItemName": "Ascension bolts",
+      "LowPrice": 69,
+      "PriceFloor": 86.0,
+      "BuyLimit": 11000,
+      "pctROI": 24.64
+    },
+    {
+      "ItemName": "Diamond ascension bolts",
+      "LowPrice": 318,
+      "PriceFloor": 338.0,
+      "BuyLimit": 11000,
+      "pctROI": 5.35
+    },
+    {
       "ItemName": "Emerald necklace",
       "LowPrice": 575,
       "PriceFloor": 590.0,
       "BuyLimit": 18000,
       "pctROI": 1.74
-    },
-    {
-      "ItemName": "Ascension bolts",
-      "LowPrice": 72,
-      "PriceFloor": 86.0,
-      "BuyLimit": 11000,
-      "pctROI": 19.44
-    },
-    {
-      "ItemName": "Diamond ascension bolts",
-      "LowPrice": 322,
-      "PriceFloor": 338.0,
-      "BuyLimit": 11000,
-      "pctROI": 4.04
     }
   ],
   "methodology": "VeryGranular"
