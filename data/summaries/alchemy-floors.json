@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:10:44.463140+00:00",
+  "updated": "2026-12-09T20:15:49.798841+00:00",
   "items": [
     {
       "ItemName": "Earth battlestaff",
@@ -16,13 +16,6 @@
       "pctROI": 2.49
     },
     {
-      "ItemName": "Water battlestaff",
-      "LowPrice": 8750,
-      "PriceFloor": 8954.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.31
-    },
-    {
       "ItemName": "Air battlestaff",
       "LowPrice": 8775,
       "PriceFloor": 8954.0,
@@ -31,10 +24,10 @@
     },
     {
       "ItemName": "Magic longbow",
-      "LowPrice": 1166,
+      "LowPrice": 1169,
       "PriceFloor": 1268.0,
       "BuyLimit": 18000,
-      "pctROI": 7.72
+      "pctROI": 7.44
     },
     {
       "ItemName": "Camphor repair kit",
@@ -58,6 +51,13 @@
       "pctROI": 8.93
     },
     {
+      "ItemName": "Diamond amulet (u)",
+      "LowPrice": 1700,
+      "PriceFloor": 1841.0,
+      "BuyLimit": 10000,
+      "pctROI": 7.24
+    },
+    {
       "ItemName": "Onyx bolts (e)",
       "LowPrice": 8486,
       "PriceFloor": 8657.0,
@@ -65,18 +65,18 @@
       "pctROI": 1.0
     },
     {
-      "ItemName": "Dragon javelin tips",
-      "LowPrice": 803,
-      "PriceFloor": 905.0,
-      "BuyLimit": 10000,
-      "pctROI": 11.58
-    },
-    {
       "ItemName": "Amethyst javelin tips",
       "LowPrice": 568,
       "PriceFloor": 650.0,
       "BuyLimit": 10000,
       "pctROI": 13.38
+    },
+    {
+      "ItemName": "Dragon javelin tips",
+      "LowPrice": 829,
+      "PriceFloor": 905.0,
+      "BuyLimit": 10000,
+      "pctROI": 8.08
     },
     {
       "ItemName": "Diamond ascension bolts",
@@ -105,13 +105,6 @@
       "PriceFloor": 89.0,
       "BuyLimit": 11000,
       "pctROI": 14.1
-    },
-    {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 365,
-      "PriceFloor": 378.0,
-      "BuyLimit": 11000,
-      "pctROI": 2.74
     }
   ],
   "methodology": "VeryGranular"
