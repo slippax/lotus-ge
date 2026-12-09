@@ -1,15 +1,22 @@
 {
-  "updated": "2026-12-09T02:35:53.593349+00:00",
+  "updated": "2026-12-09T02:40:45.505802+00:00",
   "items": [
     {
       "ItemName": "Fire battlestaff",
-      "LowPrice": 8740,
+      "LowPrice": 8650,
       "PriceFloor": 8952.0,
       "BuyLimit": 18000,
-      "pctROI": 1.41
+      "pctROI": 2.46
     },
     {
       "ItemName": "Air battlestaff",
+      "LowPrice": 8750,
+      "PriceFloor": 8952.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.29
+    },
+    {
+      "ItemName": "Water battlestaff",
       "LowPrice": 8750,
       "PriceFloor": 8952.0,
       "BuyLimit": 18000,
@@ -52,10 +59,17 @@
     },
     {
       "ItemName": "Diamond bracelet",
-      "LowPrice": 1867,
+      "LowPrice": 1868,
       "PriceFloor": 2017.0,
       "BuyLimit": 10000,
-      "pctROI": 6.96
+      "pctROI": 6.91
+    },
+    {
+      "ItemName": "Magic longbow",
+      "LowPrice": 1190,
+      "PriceFloor": 1266.0,
+      "BuyLimit": 18000,
+      "pctROI": 5.38
     },
     {
       "ItemName": "Dragon javelin tips",
@@ -63,13 +77,6 @@
       "PriceFloor": 903.0,
       "BuyLimit": 10000,
       "pctROI": 12.45
-    },
-    {
-      "ItemName": "Magic longbow",
-      "LowPrice": 1200,
-      "PriceFloor": 1266.0,
-      "BuyLimit": 18000,
-      "pctROI": 4.5
     },
     {
       "ItemName": "Ironwood repair kit",
@@ -94,10 +101,10 @@
     },
     {
       "ItemName": "Rune javelin tips",
-      "LowPrice": 495,
+      "LowPrice": 491,
       "PriceFloor": 547.0,
       "BuyLimit": 10000,
-      "pctROI": 9.49
+      "pctROI": 10.39
     },
     {
       "ItemName": "Phoenix necklace",
@@ -105,13 +112,6 @@
       "PriceFloor": 2151.0,
       "BuyLimit": 10000,
       "pctROI": 2.16
-    },
-    {
-      "ItemName": "Ruby necklace",
-      "LowPrice": 1005,
-      "PriceFloor": 1037.0,
-      "BuyLimit": 18000,
-      "pctROI": 2.19
     },
     {
       "ItemName": "Emerald necklace",
@@ -136,10 +136,10 @@
     },
     {
       "ItemName": "Ascension bolts",
-      "LowPrice": 70,
+      "LowPrice": 74,
       "PriceFloor": 87.0,
       "BuyLimit": 11000,
-      "pctROI": 24.29
+      "pctROI": 17.57
     }
   ],
   "methodology": "VeryGranular"
