@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T13:35:51.861099+00:00",
+  "updated": "2026-12-09T13:40:43.279134+00:00",
   "items": [
     {
       "ItemName": "Piscatoris teleport",
@@ -32,8 +32,23 @@
       "PotentialProfit": 6846400.0
     },
     {
+      "ItemName": "Dragon bones",
+      "CurrentPrice": 4051,
+      "BuyLimit": 7500,
+      "FiveMinMean": 4000,
+      "HourlyMean": 3995,
+      "DailyMean": 3932,
+      "WeeklyMean": 3832,
+      "MonthlyMean": 3781,
+      "BullishConfluence": 5,
+      "BearishConfluence": 0,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 3038250.0
+    },
+    {
       "ItemName": "Dragon arrowtips",
-      "CurrentPrice": 2858,
+      "CurrentPrice": 2748,
       "BuyLimit": 10000,
       "FiveMinMean": 2735,
       "HourlyMean": 2727,
@@ -44,7 +59,7 @@
       "BearishConfluence": 0,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 2858000.0
+      "PotentialProfit": 2748000.0
     },
     {
       "ItemName": "Amulet of chemistry",
@@ -75,21 +90,6 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
       "PotentialProfit": 1927800.0
-    },
-    {
-      "ItemName": "Uncut ruby",
-      "CurrentPrice": 995,
-      "BuyLimit": 10000,
-      "FiveMinMean": 986,
-      "HourlyMean": 982,
-      "DailyMean": 972,
-      "WeeklyMean": 937,
-      "MonthlyMean": 882,
-      "BullishConfluence": 5,
-      "BearishConfluence": 0,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 995000.0
     },
     {
       "ItemName": "Mystic robe top",
@@ -137,34 +137,19 @@
       "PotentialProfit": 185900.0
     },
     {
-      "ItemName": "Blighted teleport spell sack",
-      "CurrentPrice": 122,
-      "BuyLimit": 10000,
-      "FiveMinMean": 112,
-      "HourlyMean": 109,
-      "DailyMean": 104,
-      "WeeklyMean": 85,
-      "MonthlyMean": 63,
-      "BullishConfluence": 5,
-      "BearishConfluence": 0,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "WEAK_VOLUME",
-      "PotentialProfit": 122000.0
-    },
-    {
-      "ItemName": "Blue d'hide chaps",
-      "CurrentPrice": 2323,
+      "ItemName": "Iron platebody",
+      "CurrentPrice": 108,
       "BuyLimit": 125,
-      "FiveMinMean": 2190,
-      "HourlyMean": 2181,
-      "DailyMean": 2143,
-      "WeeklyMean": 2087,
-      "MonthlyMean": 2041,
+      "FiveMinMean": 95,
+      "HourlyMean": 94,
+      "DailyMean": 83,
+      "WeeklyMean": 78,
+      "MonthlyMean": 74,
       "BullishConfluence": 5,
       "BearishConfluence": 0,
       "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "WEAK_VOLUME",
-      "PotentialProfit": 29038.0
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 1350.0
     },
     {
       "ItemName": "Mystic fire staff",
@@ -210,6 +195,21 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "WEAK_VOLUME",
       "PotentialProfit": 15840000.0
+    },
+    {
+      "ItemName": "Air battlestaff",
+      "CurrentPrice": 8785,
+      "BuyLimit": 18000,
+      "FiveMinMean": 8760,
+      "HourlyMean": 8778,
+      "DailyMean": 8772,
+      "WeeklyMean": 8769,
+      "MonthlyMean": 8732,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "WEAK_VOLUME",
+      "PotentialProfit": 15813000.0
     },
     {
       "ItemName": "Infinity boots",
@@ -377,21 +377,6 @@
       "PotentialProfit": 7049900.0
     },
     {
-      "ItemName": "Ranarr weed",
-      "CurrentPrice": 4970,
-      "BuyLimit": 11000,
-      "FiveMinMean": 4968,
-      "HourlyMean": 4969,
-      "DailyMean": 4968,
-      "WeeklyMean": 4960,
-      "MonthlyMean": 4926,
-      "BullishConfluence": 4,
-      "BearishConfluence": 1,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 5467000.0
-    },
-    {
       "ItemName": "Purple sweets",
       "CurrentPrice": 4465,
       "BuyLimit": 10000,
@@ -405,6 +390,21 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
       "PotentialProfit": 4465000.0
+    },
+    {
+      "ItemName": "Black dragon leather",
+      "CurrentPrice": 3811,
+      "BuyLimit": 11000,
+      "FiveMinMean": 3806,
+      "HourlyMean": 3811,
+      "DailyMean": 3787,
+      "WeeklyMean": 3715,
+      "MonthlyMean": 3708,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "WEAK_VOLUME",
+      "PotentialProfit": 4192100.0
     },
     {
       "ItemName": "Black dragonhide",
@@ -435,21 +435,6 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "WEAK_VOLUME",
       "PotentialProfit": 3127600.0
-    },
-    {
-      "ItemName": "Dragon bones",
-      "CurrentPrice": 3955,
-      "BuyLimit": 7500,
-      "FiveMinMean": 4000,
-      "HourlyMean": 3995,
-      "DailyMean": 3932,
-      "WeeklyMean": 3832,
-      "MonthlyMean": 3781,
-      "BullishConfluence": 4,
-      "BearishConfluence": 1,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 2966250.0
     },
     {
       "ItemName": "Dragon arrow",
@@ -512,6 +497,21 @@
       "PotentialProfit": 2568000.0
     },
     {
+      "ItemName": "Grimy toadflax",
+      "CurrentPrice": 1932,
+      "BuyLimit": 13000,
+      "FiveMinMean": 1906,
+      "HourlyMean": 1904,
+      "DailyMean": 1919,
+      "WeeklyMean": 1876,
+      "MonthlyMean": 1721,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "WEAK_VOLUME",
+      "PotentialProfit": 2511600.0
+    },
+    {
       "ItemName": "Grimy avantoe",
       "CurrentPrice": 1713,
       "BuyLimit": 13000,
@@ -525,6 +525,21 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
       "PotentialProfit": 2226900.0
+    },
+    {
+      "ItemName": "Super restore(4)",
+      "CurrentPrice": 8467,
+      "BuyLimit": 2000,
+      "FiveMinMean": 8435,
+      "HourlyMean": 8415,
+      "DailyMean": 8494,
+      "WeeklyMean": 8451,
+      "MonthlyMean": 8440,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 1693400.0
     },
     {
       "ItemName": "Lunar isle teleport",
@@ -542,19 +557,19 @@
       "PotentialProfit": 1612000.0
     },
     {
-      "ItemName": "Grimy lantadyme",
-      "CurrentPrice": 1197,
-      "BuyLimit": 11000,
-      "FiveMinMean": 1176,
-      "HourlyMean": 1180,
-      "DailyMean": 1163,
-      "WeeklyMean": 1102,
-      "MonthlyMean": 1016,
+      "ItemName": "Ring of dueling(8)",
+      "CurrentPrice": 884,
+      "BuyLimit": 15000,
+      "FiveMinMean": 875,
+      "HourlyMean": 875,
+      "DailyMean": 864,
+      "WeeklyMean": 860,
+      "MonthlyMean": 796,
       "BullishConfluence": 4,
-      "BearishConfluence": 1,
+      "BearishConfluence": 0,
       "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 1316700.0
+      "VolumeConfirmation": "WEAK_VOLUME",
+      "PotentialProfit": 1326000.0
     },
     {
       "ItemName": "Ruby bracelet",
@@ -587,8 +602,23 @@
       "PotentialProfit": 1042380.0
     },
     {
+      "ItemName": "Uncut ruby",
+      "CurrentPrice": 971,
+      "BuyLimit": 10000,
+      "FiveMinMean": 986,
+      "HourlyMean": 982,
+      "DailyMean": 972,
+      "WeeklyMean": 937,
+      "MonthlyMean": 882,
+      "BullishConfluence": 4,
+      "BearishConfluence": 1,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "VOLUME_CONFIRMED",
+      "PotentialProfit": 971000.0
+    },
+    {
       "ItemName": "Earth orb",
-      "CurrentPrice": 870,
+      "CurrentPrice": 860,
       "BuyLimit": 11000,
       "FiveMinMean": 856,
       "HourlyMean": 886,
@@ -599,11 +629,26 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 957000.0
+      "PotentialProfit": 946000.0
+    },
+    {
+      "ItemName": "Aether catalyst",
+      "CurrentPrice": 370,
+      "BuyLimit": 25000,
+      "FiveMinMean": 370,
+      "HourlyMean": 364,
+      "DailyMean": 363,
+      "WeeklyMean": 349,
+      "MonthlyMean": 341,
+      "BullishConfluence": 4,
+      "BearishConfluence": 0,
+      "SignalStrength": "STRONG_BULLISH",
+      "VolumeConfirmation": "WEAK_VOLUME",
+      "PotentialProfit": 925000.0
     },
     {
       "ItemName": "Red chinchompa",
-      "CurrentPrice": 1310,
+      "CurrentPrice": 1313,
       "BuyLimit": 7000,
       "FiveMinMean": 1305,
       "HourlyMean": 1325,
@@ -614,22 +659,7 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 917000.0
-    },
-    {
-      "ItemName": "Aether catalyst",
-      "CurrentPrice": 365,
-      "BuyLimit": 25000,
-      "FiveMinMean": 370,
-      "HourlyMean": 364,
-      "DailyMean": 363,
-      "WeeklyMean": 349,
-      "MonthlyMean": 341,
-      "BullishConfluence": 4,
-      "BearishConfluence": 1,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "WEAK_VOLUME",
-      "PotentialProfit": 912500.0
+      "PotentialProfit": 919100.0
     },
     {
       "ItemName": "Teleport to house (tablet)",
@@ -648,7 +678,7 @@
     },
     {
       "ItemName": "Mithril bar",
-      "CurrentPrice": 899,
+      "CurrentPrice": 890,
       "BuyLimit": 10000,
       "FiveMinMean": 886,
       "HourlyMean": 883,
@@ -659,7 +689,7 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 899000.0
+      "PotentialProfit": 890000.0
     },
     {
       "ItemName": "Dragon javelin tips",
@@ -675,21 +705,6 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
       "PotentialProfit": 834000.0
-    },
-    {
-      "ItemName": "Sunfire splinters",
-      "CurrentPrice": 261,
-      "BuyLimit": 30000,
-      "FiveMinMean": 259,
-      "HourlyMean": 257,
-      "DailyMean": 253,
-      "WeeklyMean": 278,
-      "MonthlyMean": 272,
-      "BullishConfluence": 4,
-      "BearishConfluence": 1,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 783000.0
     },
     {
       "ItemName": "Games necklace(8)",
@@ -708,7 +723,7 @@
     },
     {
       "ItemName": "Soul rune",
-      "CurrentPrice": 309,
+      "CurrentPrice": 306,
       "BuyLimit": 25000,
       "FiveMinMean": 304,
       "HourlyMean": 305,
@@ -719,7 +734,7 @@
       "BearishConfluence": 1,
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
-      "PotentialProfit": 772500.0
+      "PotentialProfit": 765000.0
     },
     {
       "ItemName": "Blighted ancient ice sack",
@@ -735,21 +750,6 @@
       "SignalStrength": "STRONG_BULLISH",
       "VolumeConfirmation": "VOLUME_CONFIRMED",
       "PotentialProfit": 741000.0
-    },
-    {
-      "ItemName": "Forgotten brew(4)",
-      "CurrentPrice": 3471,
-      "BuyLimit": 2000,
-      "FiveMinMean": 3275,
-      "HourlyMean": 3279,
-      "DailyMean": 3053,
-      "WeeklyMean": 2942,
-      "MonthlyMean": 2429,
-      "BullishConfluence": 4,
-      "BearishConfluence": 1,
-      "SignalStrength": "STRONG_BULLISH",
-      "VolumeConfirmation": "WEAK_VOLUME",
-      "PotentialProfit": 694200.0
     }
   ],
   "methodology": "VeryGranular_MultiTimeframeConfluence"
