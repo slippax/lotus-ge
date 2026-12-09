@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:30:45.541078+00:00",
+  "updated": "2026-12-09T01:35:43.514744+00:00",
   "items": [
     {
       "ItemName": "Fire battlestaff",
@@ -7,6 +7,13 @@
       "PriceFloor": 8952.0,
       "BuyLimit": 18000,
       "pctROI": 2.46
+    },
+    {
+      "ItemName": "Air battlestaff",
+      "LowPrice": 8700,
+      "PriceFloor": 8952.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.87
     },
     {
       "ItemName": "Earth battlestaff",
@@ -28,13 +35,6 @@
       "PriceFloor": 10214.0,
       "BuyLimit": 10000,
       "pctROI": 1.71
-    },
-    {
-      "ItemName": "Air battlestaff",
-      "LowPrice": 8775,
-      "PriceFloor": 8952.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.0
     },
     {
       "ItemName": "Onyx ascension bolts (e)",
@@ -100,27 +100,6 @@
       "pctROI": 9.49
     },
     {
-      "ItemName": "Phoenix necklace",
-      "LowPrice": 2085,
-      "PriceFloor": 2151.0,
-      "BuyLimit": 10000,
-      "pctROI": 2.16
-    },
-    {
-      "ItemName": "Emerald necklace",
-      "LowPrice": 562,
-      "PriceFloor": 591.0,
-      "BuyLimit": 18000,
-      "pctROI": 4.27
-    },
-    {
-      "ItemName": "Ruby necklace",
-      "LowPrice": 1006,
-      "PriceFloor": 1037.0,
-      "BuyLimit": 18000,
-      "pctROI": 2.09
-    },
-    {
       "ItemName": "Rune incendiary cannonball",
       "LowPrice": 1365,
       "PriceFloor": 1408.0,
@@ -135,25 +114,25 @@
       "pctROI": 8.39
     },
     {
+      "ItemName": "Emerald necklace",
+      "LowPrice": 573,
+      "PriceFloor": 591.0,
+      "BuyLimit": 18000,
+      "pctROI": 2.27
+    },
+    {
+      "ItemName": "Sapphire necklace",
+      "LowPrice": 354,
+      "PriceFloor": 369.0,
+      "BuyLimit": 18000,
+      "pctROI": 3.39
+    },
+    {
       "ItemName": "Ascension bolts",
       "LowPrice": 73,
       "PriceFloor": 87.0,
       "BuyLimit": 11000,
       "pctROI": 19.18
-    },
-    {
-      "ItemName": "Ruby bracelet",
-      "LowPrice": 1102,
-      "PriceFloor": 1126.0,
-      "BuyLimit": 10000,
-      "pctROI": 1.18
-    },
-    {
-      "ItemName": "Sapphire necklace",
-      "LowPrice": 361,
-      "PriceFloor": 369.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.39
     }
   ],
   "methodology": "VeryGranular"
