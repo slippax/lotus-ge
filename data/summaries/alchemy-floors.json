@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-09T21:35:51.189317+00:00",
+  "updated": "2026-12-09T21:40:45.857661+00:00",
   "items": [
+    {
+      "ItemName": "Earth battlestaff",
+      "LowPrice": 8600,
+      "PriceFloor": 8954.0,
+      "BuyLimit": 18000,
+      "pctROI": 3.08
+    },
     {
       "ItemName": "Fire battlestaff",
       "LowPrice": 8702,
@@ -16,11 +23,11 @@
       "pctROI": 12.65
     },
     {
-      "ItemName": "Earth battlestaff",
-      "LowPrice": 8736,
+      "ItemName": "Air battlestaff",
+      "LowPrice": 8725,
       "PriceFloor": 8954.0,
       "BuyLimit": 18000,
-      "pctROI": 1.48
+      "pctROI": 1.6
     },
     {
       "ItemName": "Water battlestaff",
@@ -28,13 +35,6 @@
       "PriceFloor": 8954.0,
       "BuyLimit": 18000,
       "pctROI": 1.31
-    },
-    {
-      "ItemName": "Onyx bolts (e)",
-      "LowPrice": 8407,
-      "PriceFloor": 8657.0,
-      "BuyLimit": 11000,
-      "pctROI": 1.95
     },
     {
       "ItemName": "Amulet of glory(6)",
@@ -79,11 +79,11 @@
       "pctROI": 10.27
     },
     {
-      "ItemName": "Diamond amulet (u)",
-      "LowPrice": 1771,
-      "PriceFloor": 1841.0,
+      "ItemName": "Rune javelin tips",
+      "LowPrice": 493,
+      "PriceFloor": 549.0,
       "BuyLimit": 10000,
-      "pctROI": 2.94
+      "pctROI": 10.34
     },
     {
       "ItemName": "Phoenix necklace",
@@ -100,11 +100,11 @@
       "pctROI": 12.29
     },
     {
-      "ItemName": "Rune javelin tips",
-      "LowPrice": 508,
-      "PriceFloor": 549.0,
-      "BuyLimit": 10000,
-      "pctROI": 7.09
+      "ItemName": "Dragonstone bolts (e)",
+      "LowPrice": 360,
+      "PriceFloor": 378.0,
+      "BuyLimit": 11000,
+      "pctROI": 4.17
     },
     {
       "ItemName": "Ascension bolts",
@@ -112,13 +112,6 @@
       "PriceFloor": 89.0,
       "BuyLimit": 11000,
       "pctROI": 14.1
-    },
-    {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 365,
-      "PriceFloor": 378.0,
-      "BuyLimit": 11000,
-      "pctROI": 2.74
     }
   ],
   "methodology": "VeryGranular"
