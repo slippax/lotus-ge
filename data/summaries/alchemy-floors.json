@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-10T01:00:56.578062+00:00",
+  "updated": "2026-12-10T01:05:53.949997+00:00",
   "items": [
-    {
-      "ItemName": "Fire battlestaff",
-      "LowPrice": 8651,
-      "PriceFloor": 8955.0,
-      "BuyLimit": 18000,
-      "pctROI": 2.49
-    },
-    {
-      "ItemName": "Water battlestaff",
-      "LowPrice": 8750,
-      "PriceFloor": 8955.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.33
-    },
     {
       "ItemName": "Camphor repair kit",
       "LowPrice": 1653,
@@ -44,11 +30,18 @@
       "pctROI": 1.81
     },
     {
+      "ItemName": "Fire battlestaff",
+      "LowPrice": 8775,
+      "PriceFloor": 8955.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.04
+    },
+    {
       "ItemName": "Diamond bracelet",
-      "LowPrice": 1867,
+      "LowPrice": 1861,
       "PriceFloor": 2020.0,
       "BuyLimit": 10000,
-      "pctROI": 7.12
+      "pctROI": 7.47
     },
     {
       "ItemName": "Mahogany repair kit",
@@ -87,10 +80,17 @@
     },
     {
       "ItemName": "Diamond ascension bolts",
-      "LowPrice": 300,
+      "LowPrice": 307,
       "PriceFloor": 342.0,
       "BuyLimit": 11000,
-      "pctROI": 13.0
+      "pctROI": 10.42
+    },
+    {
+      "ItemName": "Dragonstone bolts (e)",
+      "LowPrice": 351,
+      "PriceFloor": 379.0,
+      "BuyLimit": 11000,
+      "pctROI": 7.12
     },
     {
       "ItemName": "Diamond amulet (u)",
@@ -100,18 +100,11 @@
       "pctROI": 1.5
     },
     {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 353,
-      "PriceFloor": 379.0,
-      "BuyLimit": 11000,
-      "pctROI": 6.52
-    },
-    {
       "ItemName": "Ascension bolts",
-      "LowPrice": 82,
+      "LowPrice": 80,
       "PriceFloor": 90.0,
       "BuyLimit": 11000,
-      "pctROI": 9.76
+      "pctROI": 12.5
     }
   ],
   "methodology": "VeryGranular"
