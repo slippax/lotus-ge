@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-10T11:45:44.422836+00:00",
+  "updated": "2026-12-10T11:50:56.801594+00:00",
   "items": [
-    {
-      "ItemName": "Air battlestaff",
-      "LowPrice": 8750,
-      "PriceFloor": 8957.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.35
-    },
     {
       "ItemName": "Water battlestaff",
       "LowPrice": 8750,
@@ -23,6 +16,13 @@
       "pctROI": 7.84
     },
     {
+      "ItemName": "Air battlestaff",
+      "LowPrice": 8760,
+      "PriceFloor": 8957.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.23
+    },
+    {
       "ItemName": "Diamond bracelet",
       "LowPrice": 1861,
       "PriceFloor": 2022.0,
@@ -31,10 +31,17 @@
     },
     {
       "ItemName": "Magic longbow",
-      "LowPrice": 1185,
+      "LowPrice": 1189,
       "PriceFloor": 1271.0,
       "BuyLimit": 18000,
-      "pctROI": 6.24
+      "pctROI": 5.89
+    },
+    {
+      "ItemName": "Mahogany repair kit",
+      "LowPrice": 1133,
+      "PriceFloor": 1235.0,
+      "BuyLimit": 13000,
+      "pctROI": 7.94
     },
     {
       "ItemName": "Phoenix necklace",
@@ -52,10 +59,10 @@
     },
     {
       "ItemName": "Dragon javelin tips",
-      "LowPrice": 829,
+      "LowPrice": 841,
       "PriceFloor": 908.0,
       "BuyLimit": 10000,
-      "pctROI": 8.44
+      "pctROI": 6.9
     },
     {
       "ItemName": "Rune javelin tips",
@@ -65,11 +72,18 @@
       "pctROI": 10.95
     },
     {
+      "ItemName": "Amethyst javelin tips",
+      "LowPrice": 602,
+      "PriceFloor": 653.0,
+      "BuyLimit": 10000,
+      "pctROI": 7.48
+    },
+    {
       "ItemName": "Diamond ascension bolts",
-      "LowPrice": 310,
+      "LowPrice": 314,
       "PriceFloor": 344.0,
       "BuyLimit": 11000,
-      "pctROI": 10.0
+      "pctROI": 8.6
     },
     {
       "ItemName": "Dragonstone bolts (e)",
@@ -79,25 +93,18 @@
       "pctROI": 7.69
     },
     {
-      "ItemName": "Amethyst javelin tips",
-      "LowPrice": 620,
-      "PriceFloor": 653.0,
-      "BuyLimit": 10000,
-      "pctROI": 4.35
-    },
-    {
-      "ItemName": "Ascension bolts",
-      "LowPrice": 78,
-      "PriceFloor": 91.0,
-      "BuyLimit": 11000,
-      "pctROI": 16.67
-    },
-    {
       "ItemName": "Ruby bracelet",
       "LowPrice": 1107,
       "PriceFloor": 1131.0,
       "BuyLimit": 10000,
       "pctROI": 1.17
+    },
+    {
+      "ItemName": "Ascension bolts",
+      "LowPrice": 80,
+      "PriceFloor": 91.0,
+      "BuyLimit": 11000,
+      "pctROI": 13.75
     }
   ],
   "methodology": "VeryGranular"
