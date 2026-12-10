@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-10T09:30:49.988027+00:00",
+  "updated": "2026-12-10T09:35:45.558935+00:00",
   "items": [
+    {
+      "ItemName": "Air battlestaff",
+      "LowPrice": 8750,
+      "PriceFloor": 8957.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.35
+    },
     {
       "ItemName": "Ironwood repair kit",
       "LowPrice": 1952,
@@ -52,10 +59,10 @@
     },
     {
       "ItemName": "Amethyst javelin tips",
-      "LowPrice": 601,
+      "LowPrice": 602,
       "PriceFloor": 653.0,
       "BuyLimit": 10000,
-      "pctROI": 7.65
+      "pctROI": 7.48
     },
     {
       "ItemName": "Diamond bracelet",
@@ -72,18 +79,18 @@
       "pctROI": 6.23
     },
     {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 363,
-      "PriceFloor": 381.0,
-      "BuyLimit": 11000,
-      "pctROI": 4.13
-    },
-    {
       "ItemName": "Ascension bolts",
       "LowPrice": 79,
       "PriceFloor": 91.0,
       "BuyLimit": 11000,
       "pctROI": 15.19
+    },
+    {
+      "ItemName": "Dragonstone bolts (e)",
+      "LowPrice": 374,
+      "PriceFloor": 381.0,
+      "BuyLimit": 11000,
+      "pctROI": 1.07
     }
   ],
   "methodology": "VeryGranular"
