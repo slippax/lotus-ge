@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-10T03:35:53.524362+00:00",
+  "updated": "2026-12-10T03:40:45.008053+00:00",
   "items": [
-    {
-      "ItemName": "Fire battlestaff",
-      "LowPrice": 8650,
-      "PriceFloor": 8956.0,
-      "BuyLimit": 18000,
-      "pctROI": 2.51
-    },
     {
       "ItemName": "Water battlestaff",
       "LowPrice": 8651,
       "PriceFloor": 8956.0,
       "BuyLimit": 18000,
       "pctROI": 2.5
+    },
+    {
+      "ItemName": "Fire battlestaff",
+      "LowPrice": 8736,
+      "PriceFloor": 8956.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.5
     },
     {
       "ItemName": "Camphor repair kit",
@@ -28,6 +28,13 @@
       "PriceFloor": 8956.0,
       "BuyLimit": 18000,
       "pctROI": 1.19
+    },
+    {
+      "ItemName": "Diamond bracelet",
+      "LowPrice": 1820,
+      "PriceFloor": 2021.0,
+      "BuyLimit": 10000,
+      "pctROI": 9.95
     },
     {
       "ItemName": "Magic longbow",
@@ -45,24 +52,17 @@
     },
     {
       "ItemName": "Onyx bolts (e)",
-      "LowPrice": 8432,
+      "LowPrice": 8440,
       "PriceFloor": 8659.0,
       "BuyLimit": 11000,
-      "pctROI": 1.67
-    },
-    {
-      "ItemName": "Diamond bracelet",
-      "LowPrice": 1852,
-      "PriceFloor": 2021.0,
-      "BuyLimit": 10000,
-      "pctROI": 8.05
+      "pctROI": 1.58
     },
     {
       "ItemName": "Rune javelin tips",
-      "LowPrice": 439,
+      "LowPrice": 442,
       "PriceFloor": 551.0,
       "BuyLimit": 10000,
-      "pctROI": 24.37
+      "pctROI": 23.53
     },
     {
       "ItemName": "Mahogany repair kit",
@@ -93,18 +93,18 @@
       "pctROI": 9.32
     },
     {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 360,
-      "PriceFloor": 380.0,
-      "BuyLimit": 11000,
-      "pctROI": 4.72
-    },
-    {
       "ItemName": "Ascension bolts",
       "LowPrice": 76,
       "PriceFloor": 91.0,
       "BuyLimit": 11000,
       "pctROI": 19.74
+    },
+    {
+      "ItemName": "Dragonstone bolts (e)",
+      "LowPrice": 367,
+      "PriceFloor": 380.0,
+      "BuyLimit": 11000,
+      "pctROI": 2.72
     }
   ],
   "methodology": "VeryGranular"
