@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T09:20:47.937344+00:00",
+  "updated": "2026-12-11T09:25:41.192295+00:00",
   "items": [
     {
       "ItemName": "Fire battlestaff",
@@ -7,6 +7,13 @@
       "PriceFloor": 8956.0,
       "BuyLimit": 18000,
       "pctROI": 1.56
+    },
+    {
+      "ItemName": "Water battlestaff",
+      "LowPrice": 8770,
+      "PriceFloor": 8956.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.11
     },
     {
       "ItemName": "Ironwood repair kit",
@@ -30,13 +37,6 @@
       "pctROI": 4.66
     },
     {
-      "ItemName": "Rune javelin tips",
-      "LowPrice": 493,
-      "PriceFloor": 551.0,
-      "BuyLimit": 10000,
-      "pctROI": 10.75
-    },
-    {
       "ItemName": "Mahogany repair kit",
       "LowPrice": 1182,
       "PriceFloor": 1234.0,
@@ -58,6 +58,13 @@
       "pctROI": 3.58
     },
     {
+      "ItemName": "Rune javelin tips",
+      "LowPrice": 517,
+      "PriceFloor": 551.0,
+      "BuyLimit": 10000,
+      "pctROI": 5.61
+    },
+    {
       "ItemName": "Diamond ascension bolts",
       "LowPrice": 321,
       "PriceFloor": 343.0,
@@ -72,18 +79,18 @@
       "pctROI": 18.18
     },
     {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 365,
-      "PriceFloor": 380.0,
-      "BuyLimit": 11000,
-      "pctROI": 3.29
-    },
-    {
       "ItemName": "Ruby bracelet",
       "LowPrice": 1106,
       "PriceFloor": 1130.0,
       "BuyLimit": 10000,
       "pctROI": 1.18
+    },
+    {
+      "ItemName": "Dragonstone bolts (e)",
+      "LowPrice": 371,
+      "PriceFloor": 380.0,
+      "BuyLimit": 11000,
+      "pctROI": 1.62
     }
   ],
   "methodology": "VeryGranular"
