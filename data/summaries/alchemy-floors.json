@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T05:45:45.777288+00:00",
+  "updated": "2026-12-11T05:50:46.482948+00:00",
   "items": [
     {
       "ItemName": "Water battlestaff",
@@ -30,6 +30,13 @@
       "pctROI": 5.31
     },
     {
+      "ItemName": "Magic longbow",
+      "LowPrice": 1182,
+      "PriceFloor": 1270.0,
+      "BuyLimit": 18000,
+      "pctROI": 6.43
+    },
+    {
       "ItemName": "Combat bracelet",
       "LowPrice": 12000,
       "PriceFloor": 12247.0,
@@ -51,18 +58,18 @@
       "pctROI": 6.44
     },
     {
-      "ItemName": "Rune javelin tips",
-      "LowPrice": 456,
-      "PriceFloor": 551.0,
-      "BuyLimit": 10000,
-      "pctROI": 19.74
-    },
-    {
       "ItemName": "Dragon javelin tips",
-      "LowPrice": 812,
+      "LowPrice": 809,
       "PriceFloor": 907.0,
       "BuyLimit": 10000,
-      "pctROI": 10.59
+      "pctROI": 11.0
+    },
+    {
+      "ItemName": "Rune javelin tips",
+      "LowPrice": 457,
+      "PriceFloor": 551.0,
+      "BuyLimit": 10000,
+      "pctROI": 19.47
     },
     {
       "ItemName": "Mahogany repair kit",
@@ -70,13 +77,6 @@
       "PriceFloor": 1234.0,
       "BuyLimit": 13000,
       "pctROI": 5.34
-    },
-    {
-      "ItemName": "Magic longbow",
-      "LowPrice": 1220,
-      "PriceFloor": 1270.0,
-      "BuyLimit": 18000,
-      "pctROI": 3.11
     },
     {
       "ItemName": "Amethyst javelin tips",
@@ -94,17 +94,10 @@
     },
     {
       "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 354,
+      "LowPrice": 355,
       "PriceFloor": 380.0,
       "BuyLimit": 11000,
-      "pctROI": 6.5
-    },
-    {
-      "ItemName": "Emerald necklace",
-      "LowPrice": 577,
-      "PriceFloor": 595.0,
-      "BuyLimit": 18000,
-      "pctROI": 2.25
+      "pctROI": 6.2
     },
     {
       "ItemName": "Diamond ascension bolts",
@@ -122,10 +115,17 @@
     },
     {
       "ItemName": "Ruby bracelet",
-      "LowPrice": 1105,
+      "LowPrice": 1106,
       "PriceFloor": 1130.0,
       "BuyLimit": 10000,
-      "pctROI": 1.27
+      "pctROI": 1.18
+    },
+    {
+      "ItemName": "Emerald necklace",
+      "LowPrice": 584,
+      "PriceFloor": 595.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.03
     }
   ],
   "methodology": "VeryGranular"
