@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:40:44.783682+00:00",
+  "updated": "2026-12-12T07:45:47.652482+00:00",
   "items": [
     {
       "ProductName": "Magic potion(4)",
@@ -43,7 +43,7 @@
     },
     {
       "ProductName": "Ranging potion(4)",
-      "ProductPrice": 2246,
+      "ProductPrice": 2249,
       "ProductBuyLimit": 2000,
       "Ingredient1Name": "Ranging potion(3)",
       "Ingredient1Price": 1581,
@@ -55,8 +55,8 @@
       "Ingredient3Price": 0,
       "Ingredient3Qty": "0",
       "TotalIngredientCost": 1581,
-      "ProfitPerCraft": 665,
-      "ROI": 42.06,
+      "ProfitPerCraft": 668,
+      "ROI": 42.25,
       "RecipeType": "Decant 3 to 4 (Bob Barter)",
       "QtyProduced": 1,
       "LiquidityLevel": "HIGH_LIQUIDITY"
@@ -263,7 +263,7 @@
     },
     {
       "ProductName": "Super defence(4)",
-      "ProductPrice": 3006,
+      "ProductPrice": 3001,
       "ProductBuyLimit": 2000,
       "Ingredient1Name": "Super defence(3)",
       "Ingredient1Price": 2231,
@@ -275,8 +275,8 @@
       "Ingredient3Price": 0,
       "Ingredient3Qty": "0",
       "TotalIngredientCost": 2231,
-      "ProfitPerCraft": 775,
-      "ROI": 34.74,
+      "ProfitPerCraft": 770,
+      "ROI": 34.51,
       "RecipeType": "Decant 3 to 4 (Bob Barter)",
       "QtyProduced": 1,
       "LiquidityLevel": "HIGH_LIQUIDITY"
@@ -403,7 +403,7 @@
     },
     {
       "ProductName": "Guardian boots",
-      "ProductPrice": 1175565,
+      "ProductPrice": 1178712,
       "ProductBuyLimit": 8,
       "Ingredient1Name": "Black tourmaline core",
       "Ingredient1Price": 293401,
@@ -415,8 +415,8 @@
       "Ingredient3Price": 0,
       "Ingredient3Qty": "0",
       "TotalIngredientCost": 1078304,
-      "ProfitPerCraft": 97261,
-      "ROI": 9.02,
+      "ProfitPerCraft": 100408,
+      "ROI": 9.31,
       "RecipeType": "Combine Bandos Boots with Black tourmaline core",
       "QtyProduced": 1,
       "LiquidityLevel": "LOW_LIQUIDITY"
@@ -489,14 +489,14 @@
       "Ingredient1Price": 1974,
       "Ingredient1Qty": "1",
       "Ingredient2Name": "Vial of blood",
-      "Ingredient2Price": 7102,
+      "Ingredient2Price": 7111,
       "Ingredient2Qty": "1",
       "Ingredient3Name": "",
       "Ingredient3Price": 0,
       "Ingredient3Qty": "0",
-      "TotalIngredientCost": 9276,
-      "ProfitPerCraft": 674,
-      "ROI": 7.27,
+      "TotalIngredientCost": 9285,
+      "ProfitPerCraft": 665,
+      "ROI": 7.16,
       "RecipeType": "Create Unfinished Blood Potions (Zahur)",
       "QtyProduced": 1,
       "LiquidityLevel": "HIGH_LIQUIDITY"
@@ -582,6 +582,26 @@
       "LiquidityLevel": "HIGH_LIQUIDITY"
     },
     {
+      "ProductName": "Dharok's platelegs",
+      "ProductPrice": 698789,
+      "ProductBuyLimit": 15,
+      "Ingredient1Name": "Dharok's platelegs 0",
+      "Ingredient1Price": 613000,
+      "Ingredient1Qty": "1",
+      "Ingredient2Name": "",
+      "Ingredient2Price": 0,
+      "Ingredient2Qty": "0",
+      "Ingredient3Name": "",
+      "Ingredient3Price": 0,
+      "Ingredient3Qty": "0",
+      "TotalIngredientCost": 661000,
+      "ProfitPerCraft": 37789,
+      "ROI": 5.72,
+      "RecipeType": "Repair Broken Armour (POH calculated at 80 smithing)",
+      "QtyProduced": 1,
+      "LiquidityLevel": "LOW_LIQUIDITY"
+    },
+    {
       "ProductName": "Karil's leathertop",
       "ProductPrice": 772865,
       "ProductBuyLimit": 15,
@@ -600,26 +620,6 @@
       "RecipeType": "Repair Broken Armour (POH calculated at 80 smithing)",
       "QtyProduced": 1,
       "LiquidityLevel": "LOW_LIQUIDITY"
-    },
-    {
-      "ProductName": "Kwuarm potion (unf)",
-      "ProductPrice": 2258,
-      "ProductBuyLimit": 10000,
-      "Ingredient1Name": "Kwuarm",
-      "Ingredient1Price": 1941,
-      "Ingredient1Qty": "1",
-      "Ingredient2Name": "Vial of water",
-      "Ingredient2Price": 6,
-      "Ingredient2Qty": "1",
-      "Ingredient3Name": "",
-      "Ingredient3Price": 0,
-      "Ingredient3Qty": "0",
-      "TotalIngredientCost": 2147,
-      "ProfitPerCraft": 111,
-      "ROI": 5.17,
-      "RecipeType": "Create Unfinished Potions (Zahur)",
-      "QtyProduced": 1,
-      "LiquidityLevel": "HIGH_LIQUIDITY"
     }
   ],
   "methodology": "VeryGranular_RecipeArbitrage"
