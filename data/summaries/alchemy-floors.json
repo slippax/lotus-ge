@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-12T21:05:43.451063+00:00",
+  "updated": "2026-12-12T21:10:44.677448+00:00",
   "items": [
     {
       "ItemName": "Camphor repair kit",
-      "LowPrice": 1623,
+      "LowPrice": 1625,
       "PriceFloor": 1839.0,
       "BuyLimit": 13000,
-      "pctROI": 12.2
+      "pctROI": 12.06
+    },
+    {
+      "ItemName": "Air battlestaff",
+      "LowPrice": 8750,
+      "PriceFloor": 8967.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.46
     },
     {
       "ItemName": "Earth battlestaff",
@@ -44,13 +51,6 @@
       "pctROI": 7.09
     },
     {
-      "ItemName": "Air battlestaff",
-      "LowPrice": 8790,
-      "PriceFloor": 8967.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.0
-    },
-    {
       "ItemName": "Mahogany repair kit",
       "LowPrice": 1126,
       "PriceFloor": 1245.0,
@@ -80,10 +80,10 @@
     },
     {
       "ItemName": "Rune javelin tips",
-      "LowPrice": 487,
+      "LowPrice": 475,
       "PriceFloor": 562.0,
       "BuyLimit": 10000,
-      "pctROI": 14.37
+      "pctROI": 17.26
     },
     {
       "ItemName": "Amethyst javelin tips",
@@ -107,11 +107,11 @@
       "pctROI": 10.73
     },
     {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 362,
-      "PriceFloor": 390.0,
-      "BuyLimit": 11000,
-      "pctROI": 6.91
+      "ItemName": "Ruby necklace",
+      "LowPrice": 1029,
+      "PriceFloor": 1052.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.26
     },
     {
       "ItemName": "Ascension bolts",
@@ -121,18 +121,18 @@
       "pctROI": 25.0
     },
     {
-      "ItemName": "Ruby necklace",
-      "LowPrice": 1030,
-      "PriceFloor": 1052.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.17
-    },
-    {
       "ItemName": "Ruby bracelet",
       "LowPrice": 1113,
       "PriceFloor": 1141.0,
       "BuyLimit": 10000,
       "pctROI": 1.53
+    },
+    {
+      "ItemName": "Dragonstone bolts (e)",
+      "LowPrice": 373,
+      "PriceFloor": 390.0,
+      "BuyLimit": 11000,
+      "pctROI": 3.75
     }
   ],
   "methodology": "VeryGranular"
