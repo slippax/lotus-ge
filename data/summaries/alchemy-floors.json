@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:25:43.766442+00:00",
+  "updated": "2026-12-14T17:30:49.154829+00:00",
   "items": [
     {
       "ItemName": "Water battlestaff",
@@ -16,6 +16,13 @@
       "pctROI": 11.82
     },
     {
+      "ItemName": "Ironwood repair kit",
+      "LowPrice": 1944,
+      "PriceFloor": 2138.0,
+      "BuyLimit": 13000,
+      "pctROI": 8.9
+    },
+    {
       "ItemName": "Magic longbow",
       "LowPrice": 1162,
       "PriceFloor": 1282.0,
@@ -28,6 +35,13 @@
       "PriceFloor": 8969.0,
       "BuyLimit": 18000,
       "pctROI": 1.1
+    },
+    {
+      "ItemName": "Air battlestaff",
+      "LowPrice": 8786,
+      "PriceFloor": 8969.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.07
     },
     {
       "ItemName": "Mahogany repair kit",
@@ -51,25 +65,18 @@
       "pctROI": 7.07
     },
     {
-      "ItemName": "Ironwood repair kit",
-      "LowPrice": 2021,
-      "PriceFloor": 2138.0,
-      "BuyLimit": 13000,
-      "pctROI": 4.75
-    },
-    {
-      "ItemName": "Dragon javelin tips",
-      "LowPrice": 802,
-      "PriceFloor": 920.0,
-      "BuyLimit": 10000,
-      "pctROI": 13.59
-    },
-    {
       "ItemName": "Onyx bolts (e)",
       "LowPrice": 8487,
       "PriceFloor": 8672.0,
       "BuyLimit": 11000,
       "pctROI": 1.17
+    },
+    {
+      "ItemName": "Dragon javelin tips",
+      "LowPrice": 810,
+      "PriceFloor": 920.0,
+      "BuyLimit": 10000,
+      "pctROI": 12.47
     },
     {
       "ItemName": "Amethyst javelin tips",
@@ -80,17 +87,10 @@
     },
     {
       "ItemName": "Rune javelin tips",
-      "LowPrice": 488,
+      "LowPrice": 505,
       "PriceFloor": 564.0,
       "BuyLimit": 10000,
-      "pctROI": 14.55
-    },
-    {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 349,
-      "PriceFloor": 392.0,
-      "BuyLimit": 11000,
-      "pctROI": 11.46
+      "pctROI": 10.69
     },
     {
       "ItemName": "Diamond ascension bolts",
@@ -100,18 +100,18 @@
       "pctROI": 11.36
     },
     {
+      "ItemName": "Dragonstone bolts (e)",
+      "LowPrice": 355,
+      "PriceFloor": 392.0,
+      "BuyLimit": 11000,
+      "pctROI": 9.58
+    },
+    {
       "ItemName": "Ascension bolts",
       "LowPrice": 81,
       "PriceFloor": 103.0,
       "BuyLimit": 11000,
       "pctROI": 25.93
-    },
-    {
-      "ItemName": "Diamond ascension bolts (e)",
-      "LowPrice": 357,
-      "PriceFloor": 374.0,
-      "BuyLimit": 11000,
-      "pctROI": 3.92
     }
   ],
   "methodology": "VeryGranular"
