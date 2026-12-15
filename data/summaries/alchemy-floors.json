@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-15T13:50:53.114391+00:00",
+  "updated": "2026-12-15T13:55:41.447410+00:00",
   "items": [
     {
-      "ItemName": "Fire battlestaff",
-      "LowPrice": 8717,
+      "ItemName": "Earth battlestaff",
+      "LowPrice": 8755,
       "PriceFloor": 8970.0,
       "BuyLimit": 18000,
-      "pctROI": 1.88
+      "pctROI": 1.44
+    },
+    {
+      "ItemName": "Fire battlestaff",
+      "LowPrice": 8770,
+      "PriceFloor": 8970.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.27
     },
     {
       "ItemName": "Magic longbow",
@@ -14,13 +21,6 @@
       "PriceFloor": 1283.0,
       "BuyLimit": 18000,
       "pctROI": 8.91
-    },
-    {
-      "ItemName": "Earth battlestaff",
-      "LowPrice": 8780,
-      "PriceFloor": 8970.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.15
     },
     {
       "ItemName": "Mahogany repair kit",
@@ -66,10 +66,10 @@
     },
     {
       "ItemName": "Dragon javelin tips",
-      "LowPrice": 810,
+      "LowPrice": 811,
       "PriceFloor": 921.0,
       "BuyLimit": 10000,
-      "pctROI": 12.59
+      "pctROI": 12.45
     },
     {
       "ItemName": "Amethyst javelin tips",
@@ -87,10 +87,10 @@
     },
     {
       "ItemName": "Rune javelin tips",
-      "LowPrice": 500,
+      "LowPrice": 502,
       "PriceFloor": 565.0,
       "BuyLimit": 10000,
-      "pctROI": 12.0
+      "pctROI": 11.55
     },
     {
       "ItemName": "Ruby bracelet",
@@ -114,18 +114,18 @@
       "pctROI": 3.22
     },
     {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 361,
-      "PriceFloor": 393.0,
-      "BuyLimit": 11000,
-      "pctROI": 8.03
-    },
-    {
       "ItemName": "Ascension bolts",
       "LowPrice": 85,
       "PriceFloor": 104.0,
       "BuyLimit": 11000,
       "pctROI": 21.18
+    },
+    {
+      "ItemName": "Dragonstone bolts (e)",
+      "LowPrice": 379,
+      "PriceFloor": 393.0,
+      "BuyLimit": 11000,
+      "pctROI": 2.9
     }
   ],
   "methodology": "VeryGranular"
