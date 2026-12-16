@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:10:42.048402+00:00",
+  "updated": "2026-12-16T06:15:47.793158+00:00",
   "items": [
     {
       "ItemName": "Water battlestaff",
@@ -7,6 +7,13 @@
       "PriceFloor": 8970.0,
       "BuyLimit": 18000,
       "pctROI": 1.5
+    },
+    {
+      "ItemName": "Air battlestaff",
+      "LowPrice": 8751,
+      "PriceFloor": 8970.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.49
     },
     {
       "ItemName": "Fire battlestaff",
@@ -52,10 +59,10 @@
     },
     {
       "ItemName": "Amethyst javelin tips",
-      "LowPrice": 550,
+      "LowPrice": 554,
       "PriceFloor": 666.0,
       "BuyLimit": 10000,
-      "pctROI": 20.0
+      "pctROI": 19.13
     },
     {
       "ItemName": "Diamond necklace",
@@ -79,13 +86,6 @@
       "pctROI": 9.62
     },
     {
-      "ItemName": "Ruby necklace",
-      "LowPrice": 1002,
-      "PriceFloor": 1055.0,
-      "BuyLimit": 18000,
-      "pctROI": 4.29
-    },
-    {
       "ItemName": "Rune incendiary cannonball",
       "LowPrice": 1360,
       "PriceFloor": 1426.0,
@@ -107,11 +107,25 @@
       "pctROI": 4.51
     },
     {
+      "ItemName": "Ruby necklace",
+      "LowPrice": 1020,
+      "PriceFloor": 1055.0,
+      "BuyLimit": 18000,
+      "pctROI": 2.45
+    },
+    {
       "ItemName": "Diamond ascension bolts",
       "LowPrice": 318,
       "PriceFloor": 357.0,
       "BuyLimit": 11000,
       "pctROI": 11.32
+    },
+    {
+      "ItemName": "Ruby bracelet",
+      "LowPrice": 1096,
+      "PriceFloor": 1144.0,
+      "BuyLimit": 10000,
+      "pctROI": 3.38
     },
     {
       "ItemName": "Ascension bolts",
@@ -129,10 +143,10 @@
     },
     {
       "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 380,
+      "LowPrice": 383,
       "PriceFloor": 393.0,
       "BuyLimit": 11000,
-      "pctROI": 2.63
+      "pctROI": 1.83
     }
   ],
   "methodology": "VeryGranular"
