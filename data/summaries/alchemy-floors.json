@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16T18:10:46.151444+00:00",
+  "updated": "2026-12-16T18:16:09.879134+00:00",
   "items": [
     {
       "ItemName": "Onyx bolts (e)",
-      "LowPrice": 8260,
+      "LowPrice": 8261,
       "PriceFloor": 8673.0,
       "BuyLimit": 11000,
-      "pctROI": 3.96
+      "pctROI": 3.95
     },
     {
       "ItemName": "Magic longbow",
@@ -24,6 +24,13 @@
     },
     {
       "ItemName": "Earth battlestaff",
+      "LowPrice": 8781,
+      "PriceFloor": 8970.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.14
+    },
+    {
+      "ItemName": "Water battlestaff",
       "LowPrice": 8781,
       "PriceFloor": 8970.0,
       "BuyLimit": 18000,
@@ -86,13 +93,6 @@
       "pctROI": 15.73
     },
     {
-      "ItemName": "Diamond necklace",
-      "LowPrice": 1900,
-      "PriceFloor": 1946.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.42
-    },
-    {
       "ItemName": "Ruby bracelet",
       "LowPrice": 1087,
       "PriceFloor": 1144.0,
@@ -108,17 +108,24 @@
     },
     {
       "ItemName": "Rune javelin tips",
-      "LowPrice": 526,
+      "LowPrice": 525,
       "PriceFloor": 565.0,
       "BuyLimit": 10000,
-      "pctROI": 6.46
+      "pctROI": 6.67
+    },
+    {
+      "ItemName": "Magic shortbow",
+      "LowPrice": 692,
+      "PriceFloor": 713.0,
+      "BuyLimit": 18000,
+      "pctROI": 2.02
     },
     {
       "ItemName": "Ascension bolts",
-      "LowPrice": 84,
+      "LowPrice": 83,
       "PriceFloor": 104.0,
       "BuyLimit": 11000,
-      "pctROI": 22.62
+      "pctROI": 24.1
     }
   ],
   "methodology": "VeryGranular"
