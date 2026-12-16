@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:05:45.991675+00:00",
+  "updated": "2026-12-16T05:10:41.928271+00:00",
   "items": [
     {
       "ItemName": "Magic longbow",
@@ -23,13 +23,6 @@
       "pctROI": 1.49
     },
     {
-      "ItemName": "Earth battlestaff",
-      "LowPrice": 8755,
-      "PriceFloor": 8970.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.44
-    },
-    {
       "ItemName": "Fire battlestaff",
       "LowPrice": 8758,
       "PriceFloor": 8970.0,
@@ -42,6 +35,13 @@
       "PriceFloor": 2169.0,
       "BuyLimit": 10000,
       "pctROI": 11.24
+    },
+    {
+      "ItemName": "Earth battlestaff",
+      "LowPrice": 8770,
+      "PriceFloor": 8970.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.27
     },
     {
       "ItemName": "Mahogany repair kit",
@@ -100,18 +100,18 @@
       "pctROI": 10.68
     },
     {
+      "ItemName": "Ruby necklace",
+      "LowPrice": 998,
+      "PriceFloor": 1055.0,
+      "BuyLimit": 18000,
+      "pctROI": 4.71
+    },
+    {
       "ItemName": "Rune incendiary cannonball",
       "LowPrice": 1352,
       "PriceFloor": 1426.0,
       "BuyLimit": 11000,
       "pctROI": 4.44
-    },
-    {
-      "ItemName": "Ruby necklace",
-      "LowPrice": 1013,
-      "PriceFloor": 1055.0,
-      "BuyLimit": 18000,
-      "pctROI": 3.16
     },
     {
       "ItemName": "Rune javelin tips",
@@ -122,10 +122,10 @@
     },
     {
       "ItemName": "Emerald necklace",
-      "LowPrice": 580,
+      "LowPrice": 576,
       "PriceFloor": 609.0,
       "BuyLimit": 18000,
-      "pctROI": 3.97
+      "pctROI": 4.69
     },
     {
       "ItemName": "Diamond ascension bolts",
@@ -142,18 +142,18 @@
       "pctROI": 27.16
     },
     {
+      "ItemName": "Dragonstone bolts (e)",
+      "LowPrice": 378,
+      "PriceFloor": 393.0,
+      "BuyLimit": 11000,
+      "pctROI": 3.17
+    },
+    {
       "ItemName": "Sapphire necklace",
       "LowPrice": 380,
       "PriceFloor": 387.0,
       "BuyLimit": 18000,
       "pctROI": 1.05
-    },
-    {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 386,
-      "PriceFloor": 393.0,
-      "BuyLimit": 11000,
-      "pctROI": 1.04
     }
   ],
   "methodology": "VeryGranular"
