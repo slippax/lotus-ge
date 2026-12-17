@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:00:57.331193+00:00",
+  "updated": "2026-12-17T23:05:44.233068+00:00",
   "items": [
     {
       "ItemName": "Ironwood repair kit",
@@ -16,18 +16,18 @@
       "pctROI": 12.26
     },
     {
-      "ItemName": "Camphor repair kit",
-      "LowPrice": 1635,
-      "PriceFloor": 1844.0,
-      "BuyLimit": 13000,
-      "pctROI": 11.68
-    },
-    {
       "ItemName": "Yew shield",
       "LowPrice": 20,
       "PriceFloor": 145.0,
       "BuyLimit": 18000,
       "pctROI": 620.0
+    },
+    {
+      "ItemName": "Camphor repair kit",
+      "LowPrice": 1656,
+      "PriceFloor": 1844.0,
+      "BuyLimit": 13000,
+      "pctROI": 10.27
     },
     {
       "ItemName": "Mahogany repair kit",
@@ -51,11 +51,25 @@
       "pctROI": 1.08
     },
     {
+      "ItemName": "Onyx bolts (e)",
+      "LowPrice": 8500,
+      "PriceFloor": 8675.0,
+      "BuyLimit": 11000,
+      "pctROI": 1.05
+    },
+    {
       "ItemName": "Amethyst javelin tips",
-      "LowPrice": 575,
+      "LowPrice": 581,
       "PriceFloor": 668.0,
       "BuyLimit": 10000,
-      "pctROI": 15.13
+      "pctROI": 13.94
+    },
+    {
+      "ItemName": "Dragon javelin tips",
+      "LowPrice": 842,
+      "PriceFloor": 923.0,
+      "BuyLimit": 10000,
+      "pctROI": 8.55
     },
     {
       "ItemName": "Rune incendiary cannonball",
@@ -63,6 +77,13 @@
       "PriceFloor": 1428.0,
       "BuyLimit": 11000,
       "pctROI": 4.59
+    },
+    {
+      "ItemName": "Ruby bracelet",
+      "LowPrice": 1094,
+      "PriceFloor": 1146.0,
+      "BuyLimit": 10000,
+      "pctROI": 3.75
     },
     {
       "ItemName": "Dragonstone bolts (e)",
@@ -79,18 +100,18 @@
       "pctROI": 9.2
     },
     {
-      "ItemName": "Dragon javelin tips",
-      "LowPrice": 884,
-      "PriceFloor": 923.0,
+      "ItemName": "Rune javelin tips",
+      "LowPrice": 535,
+      "PriceFloor": 567.0,
       "BuyLimit": 10000,
-      "pctROI": 3.39
+      "pctROI": 5.05
     },
     {
       "ItemName": "Ruby necklace",
-      "LowPrice": 1034,
+      "LowPrice": 1033,
       "PriceFloor": 1057.0,
       "BuyLimit": 18000,
-      "pctROI": 1.26
+      "pctROI": 1.36
     },
     {
       "ItemName": "Ascension bolts",
@@ -105,13 +126,6 @@
       "PriceFloor": 377.0,
       "BuyLimit": 11000,
       "pctROI": 4.18
-    },
-    {
-      "ItemName": "Rune javelin tips",
-      "LowPrice": 550,
-      "PriceFloor": 567.0,
-      "BuyLimit": 10000,
-      "pctROI": 2.18
     }
   ],
   "methodology": "VeryGranular"
