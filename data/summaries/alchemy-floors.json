@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-17T17:50:49.100809+00:00",
+  "updated": "2026-12-17T17:55:49.962558+00:00",
   "items": [
+    {
+      "ItemName": "Ironwood repair kit",
+      "LowPrice": 1914,
+      "PriceFloor": 2141.0,
+      "BuyLimit": 13000,
+      "pctROI": 10.76
+    },
     {
       "ItemName": "Magic longbow",
       "LowPrice": 1126,
@@ -17,17 +24,10 @@
     },
     {
       "ItemName": "Mahogany repair kit",
-      "LowPrice": 1095,
+      "LowPrice": 1111,
       "PriceFloor": 1250.0,
       "BuyLimit": 13000,
-      "pctROI": 13.06
-    },
-    {
-      "ItemName": "Ironwood repair kit",
-      "LowPrice": 1985,
-      "PriceFloor": 2141.0,
-      "BuyLimit": 13000,
-      "pctROI": 6.8
+      "pctROI": 11.43
     },
     {
       "ItemName": "Onyx ascension bolts (e)",
@@ -49,6 +49,13 @@
       "PriceFloor": 1844.0,
       "BuyLimit": 13000,
       "pctROI": 5.79
+    },
+    {
+      "ItemName": "Combat bracelet",
+      "LowPrice": 12011,
+      "PriceFloor": 12263.0,
+      "BuyLimit": 10000,
+      "pctROI": 1.08
     },
     {
       "ItemName": "Diamond bracelet",
@@ -101,10 +108,17 @@
     },
     {
       "ItemName": "Ascension bolts",
-      "LowPrice": 93,
+      "LowPrice": 90,
       "PriceFloor": 106.0,
       "BuyLimit": 11000,
-      "pctROI": 12.9
+      "pctROI": 16.67
+    },
+    {
+      "ItemName": "Diamond ascension bolts (e)",
+      "LowPrice": 366,
+      "PriceFloor": 377.0,
+      "BuyLimit": 11000,
+      "pctROI": 2.19
     }
   ],
   "methodology": "VeryGranular"
