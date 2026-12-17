@@ -1,19 +1,12 @@
 {
-  "updated": "2026-12-17T14:50:43.766403+00:00",
+  "updated": "2026-12-17T14:55:50.444167+00:00",
   "items": [
     {
       "ItemName": "Magic longbow",
-      "LowPrice": 1136,
+      "LowPrice": 1126,
       "PriceFloor": 1285.0,
       "BuyLimit": 18000,
-      "pctROI": 12.06
-    },
-    {
-      "ItemName": "Fire battlestaff",
-      "LowPrice": 8755,
-      "PriceFloor": 8972.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.46
+      "pctROI": 13.06
     },
     {
       "ItemName": "Camphor repair kit",
@@ -21,6 +14,13 @@
       "PriceFloor": 1844.0,
       "BuyLimit": 13000,
       "pctROI": 10.07
+    },
+    {
+      "ItemName": "Fire battlestaff",
+      "LowPrice": 8765,
+      "PriceFloor": 8972.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.35
     },
     {
       "ItemName": "Ironwood repair kit",
@@ -87,24 +87,10 @@
     },
     {
       "ItemName": "Diamond ascension bolts",
-      "LowPrice": 318,
+      "LowPrice": 326,
       "PriceFloor": 359.0,
       "BuyLimit": 11000,
-      "pctROI": 11.95
-    },
-    {
-      "ItemName": "Rune javelin tips",
-      "LowPrice": 538,
-      "PriceFloor": 567.0,
-      "BuyLimit": 10000,
-      "pctROI": 4.46
-    },
-    {
-      "ItemName": "Magic shortbow",
-      "LowPrice": 695,
-      "PriceFloor": 715.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.87
+      "pctROI": 9.2
     },
     {
       "ItemName": "Ascension bolts",
@@ -112,6 +98,20 @@
       "PriceFloor": 106.0,
       "BuyLimit": 11000,
       "pctROI": 16.67
+    },
+    {
+      "ItemName": "Magic shortbow",
+      "LowPrice": 699,
+      "PriceFloor": 715.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.29
+    },
+    {
+      "ItemName": "Rune javelin tips",
+      "LowPrice": 556,
+      "PriceFloor": 567.0,
+      "BuyLimit": 10000,
+      "pctROI": 1.08
     }
   ],
   "methodology": "VeryGranular"
