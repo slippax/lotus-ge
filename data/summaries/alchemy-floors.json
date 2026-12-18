@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-18T10:05:38.067065+00:00",
+  "updated": "2026-12-18T10:10:46.315961+00:00",
   "items": [
     {
+      "ItemName": "Ironwood repair kit",
+      "LowPrice": 1952,
+      "PriceFloor": 2140.0,
+      "BuyLimit": 13000,
+      "pctROI": 8.56
+    },
+    {
       "ItemName": "Magic longbow",
-      "LowPrice": 1178,
+      "LowPrice": 1161,
       "PriceFloor": 1284.0,
       "BuyLimit": 18000,
-      "pctROI": 7.98
+      "pctROI": 9.56
     },
     {
       "ItemName": "Yew shield",
@@ -14,20 +21,6 @@
       "PriceFloor": 144.0,
       "BuyLimit": 18000,
       "pctROI": 186.0
-    },
-    {
-      "ItemName": "Ironwood repair kit",
-      "LowPrice": 2000,
-      "PriceFloor": 2140.0,
-      "BuyLimit": 13000,
-      "pctROI": 5.95
-    },
-    {
-      "ItemName": "Mahogany repair kit",
-      "LowPrice": 1139,
-      "PriceFloor": 1249.0,
-      "BuyLimit": 13000,
-      "pctROI": 8.6
     },
     {
       "ItemName": "Phoenix necklace",
@@ -65,6 +58,13 @@
       "pctROI": 4.51
     },
     {
+      "ItemName": "Mahogany repair kit",
+      "LowPrice": 1195,
+      "PriceFloor": 1249.0,
+      "BuyLimit": 13000,
+      "pctROI": 3.51
+    },
+    {
       "ItemName": "Dragonstone bolts (e)",
       "LowPrice": 343,
       "PriceFloor": 394.0,
@@ -73,10 +73,10 @@
     },
     {
       "ItemName": "Dragon javelin tips",
-      "LowPrice": 871,
+      "LowPrice": 870,
       "PriceFloor": 922.0,
       "BuyLimit": 10000,
-      "pctROI": 4.82
+      "pctROI": 4.94
     },
     {
       "ItemName": "Diamond ascension bolts",
@@ -94,10 +94,10 @@
     },
     {
       "ItemName": "Ascension bolts",
-      "LowPrice": 88,
+      "LowPrice": 87,
       "PriceFloor": 105.0,
       "BuyLimit": 11000,
-      "pctROI": 18.18
+      "pctROI": 19.54
     }
   ],
   "methodology": "VeryGranular"
