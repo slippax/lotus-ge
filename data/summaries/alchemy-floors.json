@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:05:57.888040+00:00",
+  "updated": "2026-12-18T13:10:47.181186+00:00",
   "items": [
     {
       "ItemName": "Magic longbow",
@@ -23,11 +23,18 @@
       "pctROI": 6.06
     },
     {
+      "ItemName": "Combat bracelet",
+      "LowPrice": 12011,
+      "PriceFloor": 12262.0,
+      "BuyLimit": 10000,
+      "pctROI": 1.07
+    },
+    {
       "ItemName": "Phoenix necklace",
-      "LowPrice": 2000,
+      "LowPrice": 2021,
       "PriceFloor": 2170.0,
       "BuyLimit": 10000,
-      "pctROI": 7.45
+      "pctROI": 6.33
     },
     {
       "ItemName": "Mahogany repair kit",
@@ -72,18 +79,18 @@
       "pctROI": 4.51
     },
     {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 353,
-      "PriceFloor": 394.0,
-      "BuyLimit": 11000,
-      "pctROI": 10.76
-    },
-    {
       "ItemName": "Diamond ascension bolts",
-      "LowPrice": 325,
+      "LowPrice": 307,
       "PriceFloor": 358.0,
       "BuyLimit": 11000,
-      "pctROI": 9.23
+      "pctROI": 15.64
+    },
+    {
+      "ItemName": "Dragonstone bolts (e)",
+      "LowPrice": 354,
+      "PriceFloor": 394.0,
+      "BuyLimit": 11000,
+      "pctROI": 10.45
     },
     {
       "ItemName": "Rune javelin tips",
@@ -108,10 +115,10 @@
     },
     {
       "ItemName": "Ascension bolts",
-      "LowPrice": 86,
+      "LowPrice": 90,
       "PriceFloor": 105.0,
       "BuyLimit": 11000,
-      "pctROI": 20.93
+      "pctROI": 15.56
     }
   ],
   "methodology": "VeryGranular"
