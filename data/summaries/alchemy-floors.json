@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:05:55.629825+00:00",
+  "updated": "2026-12-20T22:10:46.676222+00:00",
   "items": [
     {
       "ItemName": "Onyx ascension bolts (e)",
@@ -9,11 +9,18 @@
       "pctROI": 4.46
     },
     {
-      "ItemName": "Earth battlestaff",
-      "LowPrice": 8710,
+      "ItemName": "Camphor repair kit",
+      "LowPrice": 1561,
+      "PriceFloor": 1847.0,
+      "BuyLimit": 13000,
+      "pctROI": 17.17
+    },
+    {
+      "ItemName": "Water battlestaff",
+      "LowPrice": 8700,
       "PriceFloor": 8975.0,
       "BuyLimit": 18000,
-      "pctROI": 2.02
+      "pctROI": 2.14
     },
     {
       "ItemName": "Ironwood repair kit",
@@ -23,25 +30,18 @@
       "pctROI": 10.23
     },
     {
-      "ItemName": "Magic longbow",
-      "LowPrice": 1179,
-      "PriceFloor": 1288.0,
-      "BuyLimit": 18000,
-      "pctROI": 8.23
-    },
-    {
-      "ItemName": "Camphor repair kit",
-      "LowPrice": 1695,
-      "PriceFloor": 1847.0,
-      "BuyLimit": 13000,
-      "pctROI": 7.91
-    },
-    {
-      "ItemName": "Water battlestaff",
-      "LowPrice": 8795,
+      "ItemName": "Earth battlestaff",
+      "LowPrice": 8768,
       "PriceFloor": 8975.0,
       "BuyLimit": 18000,
-      "pctROI": 1.03
+      "pctROI": 1.35
+    },
+    {
+      "ItemName": "Magic longbow",
+      "LowPrice": 1159,
+      "PriceFloor": 1288.0,
+      "BuyLimit": 18000,
+      "pctROI": 10.09
     },
     {
       "ItemName": "Phoenix necklace",
@@ -58,13 +58,6 @@
       "pctROI": 7.33
     },
     {
-      "ItemName": "Combat bracelet",
-      "LowPrice": 12012,
-      "PriceFloor": 12266.0,
-      "BuyLimit": 10000,
-      "pctROI": 1.1
-    },
-    {
       "ItemName": "Onyx bolts (e)",
       "LowPrice": 8485,
       "PriceFloor": 8678.0,
@@ -73,10 +66,17 @@
     },
     {
       "ItemName": "Dragon javelin tips",
-      "LowPrice": 814,
+      "LowPrice": 801,
       "PriceFloor": 926.0,
       "BuyLimit": 10000,
-      "pctROI": 12.65
+      "pctROI": 14.48
+    },
+    {
+      "ItemName": "Ruby necklace",
+      "LowPrice": 994,
+      "PriceFloor": 1060.0,
+      "BuyLimit": 18000,
+      "pctROI": 5.63
     },
     {
       "ItemName": "Diamond necklace",
@@ -93,6 +93,13 @@
       "pctROI": 6.16
     },
     {
+      "ItemName": "Rune javelin tips",
+      "LowPrice": 473,
+      "PriceFloor": 570.0,
+      "BuyLimit": 10000,
+      "pctROI": 19.45
+    },
+    {
       "ItemName": "Amethyst javelin tips",
       "LowPrice": 580,
       "PriceFloor": 671.0,
@@ -100,25 +107,11 @@
       "pctROI": 14.66
     },
     {
-      "ItemName": "Rune javelin tips",
-      "LowPrice": 485,
-      "PriceFloor": 570.0,
-      "BuyLimit": 10000,
-      "pctROI": 16.49
-    },
-    {
       "ItemName": "Emerald necklace",
       "LowPrice": 573,
       "PriceFloor": 614.0,
       "BuyLimit": 18000,
       "pctROI": 6.11
-    },
-    {
-      "ItemName": "Ruby necklace",
-      "LowPrice": 1015,
-      "PriceFloor": 1060.0,
-      "BuyLimit": 18000,
-      "pctROI": 3.45
     },
     {
       "ItemName": "Sapphire bracelet",
@@ -150,10 +143,10 @@
     },
     {
       "ItemName": "Ascension bolts",
-      "LowPrice": 93,
+      "LowPrice": 95,
       "PriceFloor": 109.0,
       "BuyLimit": 11000,
-      "pctROI": 16.13
+      "pctROI": 13.68
     }
   ],
   "methodology": "VeryGranular"
