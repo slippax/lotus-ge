@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:05:58.546488+00:00",
+  "updated": "2026-12-20T00:10:54.496040+00:00",
   "items": [
     {
       "ItemName": "Earth battlestaff",
@@ -14,6 +14,20 @@
       "PriceFloor": 1849.0,
       "BuyLimit": 13000,
       "pctROI": 11.99
+    },
+    {
+      "ItemName": "Water battlestaff",
+      "LowPrice": 8750,
+      "PriceFloor": 8977.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.58
+    },
+    {
+      "ItemName": "Air battlestaff",
+      "LowPrice": 8751,
+      "PriceFloor": 8977.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.57
     },
     {
       "ItemName": "Onyx bolts (e)",
@@ -45,10 +59,10 @@
     },
     {
       "ItemName": "Diamond necklace",
-      "LowPrice": 1850,
+      "LowPrice": 1852,
       "PriceFloor": 1953.0,
       "BuyLimit": 18000,
-      "pctROI": 4.54
+      "pctROI": 4.43
     },
     {
       "ItemName": "Mahogany repair kit",
@@ -58,25 +72,18 @@
       "pctROI": 9.04
     },
     {
+      "ItemName": "Dragon javelin tips",
+      "LowPrice": 801,
+      "PriceFloor": 928.0,
+      "BuyLimit": 10000,
+      "pctROI": 14.73
+    },
+    {
       "ItemName": "Amethyst javelin tips",
       "LowPrice": 560,
       "PriceFloor": 673.0,
       "BuyLimit": 10000,
       "pctROI": 19.11
-    },
-    {
-      "ItemName": "Dragon javelin tips",
-      "LowPrice": 814,
-      "PriceFloor": 928.0,
-      "BuyLimit": 10000,
-      "pctROI": 12.9
-    },
-    {
-      "ItemName": "Rune javelin tips",
-      "LowPrice": 482,
-      "PriceFloor": 572.0,
-      "BuyLimit": 10000,
-      "pctROI": 17.63
     },
     {
       "ItemName": "Ruby necklace",
@@ -86,11 +93,25 @@
       "pctROI": 4.57
     },
     {
+      "ItemName": "Rune javelin tips",
+      "LowPrice": 485,
+      "PriceFloor": 572.0,
+      "BuyLimit": 10000,
+      "pctROI": 16.91
+    },
+    {
       "ItemName": "Ironwood repair kit",
       "LowPrice": 2067,
       "PriceFloor": 2146.0,
       "BuyLimit": 13000,
       "pctROI": 2.81
+    },
+    {
+      "ItemName": "Dragonstone bolts (e)",
+      "LowPrice": 339,
+      "PriceFloor": 400.0,
+      "BuyLimit": 11000,
+      "pctROI": 16.81
     },
     {
       "ItemName": "Phoenix necklace",
@@ -107,11 +128,11 @@
       "pctROI": 4.78
     },
     {
-      "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 350,
-      "PriceFloor": 400.0,
+      "ItemName": "Diamond ascension bolts",
+      "LowPrice": 320,
+      "PriceFloor": 364.0,
       "BuyLimit": 11000,
-      "pctROI": 13.14
+      "pctROI": 12.81
     },
     {
       "ItemName": "Redwood shield",
@@ -119,13 +140,6 @@
       "PriceFloor": 530.0,
       "BuyLimit": 18000,
       "pctROI": 5.0
-    },
-    {
-      "ItemName": "Diamond ascension bolts",
-      "LowPrice": 321,
-      "PriceFloor": 364.0,
-      "BuyLimit": 11000,
-      "pctROI": 12.46
     },
     {
       "ItemName": "Magic shortbow",
@@ -140,13 +154,6 @@
       "PriceFloor": 111.0,
       "BuyLimit": 11000,
       "pctROI": 22.22
-    },
-    {
-      "ItemName": "Dragonstone bolts",
-      "LowPrice": 332,
-      "PriceFloor": 344.0,
-      "BuyLimit": 11000,
-      "pctROI": 2.71
     }
   ],
   "methodology": "VeryGranular"
