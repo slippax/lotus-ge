@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:00:54.128616+00:00",
+  "updated": "2026-12-21T07:05:46.721934+00:00",
   "items": [
     {
       "ProductName": "Magic potion(4)",
@@ -103,7 +103,7 @@
     },
     {
       "ProductName": "Prayer potion(4)",
-      "ProductPrice": 7767,
+      "ProductPrice": 7745,
       "ProductBuyLimit": 2000,
       "Ingredient1Name": "Prayer potion(3)",
       "Ingredient1Price": 5520,
@@ -115,15 +115,15 @@
       "Ingredient3Price": 0,
       "Ingredient3Qty": "0",
       "TotalIngredientCost": 5520,
-      "ProfitPerCraft": 2247,
-      "ROI": 40.71,
+      "ProfitPerCraft": 2225,
+      "ROI": 40.31,
       "RecipeType": "Decant 3 to 4 (Bob Barter)",
       "QtyProduced": 1,
       "LiquidityLevel": "HIGH_LIQUIDITY"
     },
     {
       "ProductName": "Super defence(4)",
-      "ProductPrice": 3031,
+      "ProductPrice": 3036,
       "ProductBuyLimit": 2000,
       "Ingredient1Name": "Super defence(3)",
       "Ingredient1Price": 2167,
@@ -135,8 +135,8 @@
       "Ingredient3Price": 0,
       "Ingredient3Qty": "0",
       "TotalIngredientCost": 2167,
-      "ProfitPerCraft": 864,
-      "ROI": 39.87,
+      "ProfitPerCraft": 869,
+      "ROI": 40.1,
       "RecipeType": "Decant 3 to 4 (Bob Barter)",
       "QtyProduced": 1,
       "LiquidityLevel": "HIGH_LIQUIDITY"
@@ -323,7 +323,7 @@
     },
     {
       "ProductName": "Ahrim's robetop",
-      "ProductPrice": 962817,
+      "ProductPrice": 953462,
       "ProductBuyLimit": 15,
       "Ingredient1Name": "Ahrim's robetop 0",
       "Ingredient1Price": 802456,
@@ -335,8 +335,8 @@
       "Ingredient3Price": 0,
       "Ingredient3Qty": "0",
       "TotalIngredientCost": 856456,
-      "ProfitPerCraft": 106361,
-      "ROI": 12.42,
+      "ProfitPerCraft": 97006,
+      "ROI": 11.33,
       "RecipeType": "Repair Broken Armour (POH calculated at 80 smithing)",
       "QtyProduced": 1,
       "LiquidityLevel": "HIGH_LIQUIDITY"
@@ -402,28 +402,8 @@
       "LiquidityLevel": "HIGH_LIQUIDITY"
     },
     {
-      "ProductName": "Super combat potion(1)",
-      "ProductPrice": 2807,
-      "ProductBuyLimit": 2000,
-      "Ingredient1Name": "Super combat potion(4)",
-      "Ingredient1Price": 10600,
-      "Ingredient1Qty": "1",
-      "Ingredient2Name": "",
-      "Ingredient2Price": 0,
-      "Ingredient2Qty": "0",
-      "Ingredient3Name": "",
-      "Ingredient3Price": 0,
-      "Ingredient3Qty": "0",
-      "TotalIngredientCost": 10624,
-      "ProfitPerCraft": 604,
-      "ROI": 5.69,
-      "RecipeType": "Decant 4 to 1 (Bob Barter)",
-      "QtyProduced": 4,
-      "LiquidityLevel": "HIGH_LIQUIDITY"
-    },
-    {
       "ProductName": "Torag's helm",
-      "ProductPrice": 154490,
+      "ProductPrice": 155834,
       "ProductBuyLimit": 15,
       "Ingredient1Name": "Torag's helm 0",
       "Ingredient1Price": 111000,
@@ -435,11 +415,31 @@
       "Ingredient3Price": 0,
       "Ingredient3Qty": "0",
       "TotalIngredientCost": 147000,
-      "ProfitPerCraft": 7490,
-      "ROI": 5.1,
+      "ProfitPerCraft": 8834,
+      "ROI": 6.01,
       "RecipeType": "Repair Broken Armour (POH calculated at 80 smithing)",
       "QtyProduced": 1,
       "LiquidityLevel": "LOW_LIQUIDITY"
+    },
+    {
+      "ProductName": "Kwuarm potion (unf)",
+      "ProductPrice": 2225,
+      "ProductBuyLimit": 10000,
+      "Ingredient1Name": "Kwuarm",
+      "Ingredient1Price": 1904,
+      "Ingredient1Qty": "1",
+      "Ingredient2Name": "Vial of water",
+      "Ingredient2Price": 6,
+      "Ingredient2Qty": "1",
+      "Ingredient3Name": "",
+      "Ingredient3Price": 0,
+      "Ingredient3Qty": "0",
+      "TotalIngredientCost": 2110,
+      "ProfitPerCraft": 115,
+      "ROI": 5.45,
+      "RecipeType": "Create Unfinished Potions (Zahur)",
+      "QtyProduced": 1,
+      "LiquidityLevel": "HIGH_LIQUIDITY"
     }
   ],
   "methodology": "VeryGranular_RecipeArbitrage"
