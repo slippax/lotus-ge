@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-27T17:45:46.331887+00:00",
+  "updated": "2026-12-27T17:50:46.464375+00:00",
   "items": [
-    {
-      "ItemName": "Water battlestaff",
-      "LowPrice": 8689,
-      "PriceFloor": 8976.0,
-      "BuyLimit": 18000,
-      "pctROI": 2.28
-    },
     {
       "ItemName": "Air battlestaff",
       "LowPrice": 8750,
@@ -23,6 +16,13 @@
       "pctROI": 10.64
     },
     {
+      "ItemName": "Magic longbow",
+      "LowPrice": 1160,
+      "PriceFloor": 1289.0,
+      "BuyLimit": 18000,
+      "pctROI": 10.09
+    },
+    {
       "ItemName": "Earth battlestaff",
       "LowPrice": 8775,
       "PriceFloor": 8976.0,
@@ -30,11 +30,11 @@
       "pctROI": 1.28
     },
     {
-      "ItemName": "Magic longbow",
-      "LowPrice": 1165,
-      "PriceFloor": 1289.0,
+      "ItemName": "Water battlestaff",
+      "LowPrice": 8778,
+      "PriceFloor": 8976.0,
       "BuyLimit": 18000,
-      "pctROI": 9.61
+      "pctROI": 1.24
     },
     {
       "ItemName": "Phoenix necklace",
@@ -80,17 +80,24 @@
     },
     {
       "ItemName": "Amethyst javelin tips",
-      "LowPrice": 577,
+      "LowPrice": 572,
       "PriceFloor": 672.0,
       "BuyLimit": 10000,
-      "pctROI": 15.42
+      "pctROI": 16.43
     },
     {
       "ItemName": "Dragon javelin tips",
-      "LowPrice": 833,
+      "LowPrice": 834,
       "PriceFloor": 927.0,
       "BuyLimit": 10000,
-      "pctROI": 10.2
+      "pctROI": 10.07
+    },
+    {
+      "ItemName": "Rune javelin tips",
+      "LowPrice": 506,
+      "PriceFloor": 571.0,
+      "BuyLimit": 10000,
+      "pctROI": 11.86
     },
     {
       "ItemName": "Rune incendiary cannonball",
@@ -121,18 +128,11 @@
       "pctROI": 3.08
     },
     {
-      "ItemName": "Rune javelin tips",
-      "LowPrice": 532,
-      "PriceFloor": 571.0,
-      "BuyLimit": 10000,
-      "pctROI": 6.39
-    },
-    {
       "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 376,
+      "LowPrice": 372,
       "PriceFloor": 399.0,
       "BuyLimit": 11000,
-      "pctROI": 5.32
+      "pctROI": 6.45
     },
     {
       "ItemName": "Ascension bolts",
@@ -143,10 +143,17 @@
     },
     {
       "ItemName": "Diamond ascension bolts",
-      "LowPrice": 352,
+      "LowPrice": 353,
       "PriceFloor": 363.0,
       "BuyLimit": 11000,
-      "pctROI": 2.27
+      "pctROI": 1.98
+    },
+    {
+      "ItemName": "Sapphire necklace",
+      "LowPrice": 385,
+      "PriceFloor": 392.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.04
     }
   ],
   "methodology": "VeryGranular"
