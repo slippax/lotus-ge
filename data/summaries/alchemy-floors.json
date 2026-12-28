@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T14:55:45.689708+00:00",
+  "updated": "2026-12-28T15:00:51.396292+00:00",
   "items": [
+    {
+      "ItemName": "Water battlestaff",
+      "LowPrice": 8625,
+      "PriceFloor": 8976.0,
+      "BuyLimit": 18000,
+      "pctROI": 3.04
+    },
     {
       "ItemName": "Fire battlestaff",
       "LowPrice": 8715,
@@ -10,10 +17,17 @@
     },
     {
       "ItemName": "Magic longbow",
-      "LowPrice": 1112,
+      "LowPrice": 1117,
       "PriceFloor": 1289.0,
       "BuyLimit": 18000,
-      "pctROI": 14.84
+      "pctROI": 14.32
+    },
+    {
+      "ItemName": "Combat bracelet",
+      "LowPrice": 11912,
+      "PriceFloor": 12267.0,
+      "BuyLimit": 10000,
+      "pctROI": 1.96
     },
     {
       "ItemName": "Amulet of glory(6)",
@@ -44,13 +58,6 @@
       "pctROI": 8.41
     },
     {
-      "ItemName": "Combat bracelet",
-      "LowPrice": 12001,
-      "PriceFloor": 12267.0,
-      "BuyLimit": 10000,
-      "pctROI": 1.2
-    },
-    {
       "ItemName": "Mahogany repair kit",
       "LowPrice": 1144,
       "PriceFloor": 1254.0,
@@ -58,18 +65,18 @@
       "pctROI": 8.57
     },
     {
-      "ItemName": "Dragon javelin tips",
-      "LowPrice": 813,
-      "PriceFloor": 927.0,
-      "BuyLimit": 10000,
-      "pctROI": 12.92
-    },
-    {
       "ItemName": "Onyx bolts (e)",
-      "LowPrice": 8500,
+      "LowPrice": 8480,
       "PriceFloor": 8679.0,
       "BuyLimit": 11000,
-      "pctROI": 1.09
+      "pctROI": 1.33
+    },
+    {
+      "ItemName": "Dragon javelin tips",
+      "LowPrice": 815,
+      "PriceFloor": 927.0,
+      "BuyLimit": 10000,
+      "pctROI": 12.64
     },
     {
       "ItemName": "Diamond bracelet",
@@ -80,10 +87,10 @@
     },
     {
       "ItemName": "Rune javelin tips",
-      "LowPrice": 485,
+      "LowPrice": 486,
       "PriceFloor": 571.0,
       "BuyLimit": 10000,
-      "pctROI": 16.7
+      "pctROI": 16.46
     },
     {
       "ItemName": "Amethyst javelin tips",
@@ -108,17 +115,10 @@
     },
     {
       "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 370,
+      "LowPrice": 372,
       "PriceFloor": 399.0,
       "BuyLimit": 11000,
-      "pctROI": 7.03
-    },
-    {
-      "ItemName": "Diamond ascension bolts",
-      "LowPrice": 337,
-      "PriceFloor": 363.0,
-      "BuyLimit": 11000,
-      "pctROI": 6.82
+      "pctROI": 6.45
     },
     {
       "ItemName": "Diamond amulet",
@@ -133,6 +133,13 @@
       "PriceFloor": 110.0,
       "BuyLimit": 11000,
       "pctROI": 18.48
+    },
+    {
+      "ItemName": "Diamond ascension bolts",
+      "LowPrice": 345,
+      "PriceFloor": 363.0,
+      "BuyLimit": 11000,
+      "pctROI": 4.35
     }
   ],
   "methodology": "VeryGranular"
