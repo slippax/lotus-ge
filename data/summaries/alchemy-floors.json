@@ -1,19 +1,33 @@
 {
-  "updated": "2026-12-29T12:40:46.514350+00:00",
+  "updated": "2026-12-29T12:45:44.643638+00:00",
   "items": [
     {
-      "ItemName": "Water battlestaff",
+      "ItemName": "Earth battlestaff",
+      "LowPrice": 8657,
+      "PriceFloor": 8973.0,
+      "BuyLimit": 18000,
+      "pctROI": 2.62
+    },
+    {
+      "ItemName": "Magic longbow",
+      "LowPrice": 1131,
+      "PriceFloor": 1286.0,
+      "BuyLimit": 18000,
+      "pctROI": 12.64
+    },
+    {
+      "ItemName": "Air battlestaff",
       "LowPrice": 8750,
       "PriceFloor": 8973.0,
       "BuyLimit": 18000,
       "pctROI": 1.53
     },
     {
-      "ItemName": "Earth battlestaff",
-      "LowPrice": 8752,
+      "ItemName": "Water battlestaff",
+      "LowPrice": 8750,
       "PriceFloor": 8973.0,
       "BuyLimit": 18000,
-      "pctROI": 1.51
+      "pctROI": 1.53
     },
     {
       "ItemName": "Camphor repair kit",
@@ -23,32 +37,11 @@
       "pctROI": 10.73
     },
     {
-      "ItemName": "Mahogany repair kit",
-      "LowPrice": 1064,
-      "PriceFloor": 1251.0,
-      "BuyLimit": 13000,
-      "pctROI": 16.45
-    },
-    {
-      "ItemName": "Magic longbow",
-      "LowPrice": 1155,
-      "PriceFloor": 1286.0,
-      "BuyLimit": 18000,
-      "pctROI": 10.3
-    },
-    {
       "ItemName": "Ironwood repair kit",
       "LowPrice": 1971,
       "PriceFloor": 2142.0,
       "BuyLimit": 13000,
       "pctROI": 7.61
-    },
-    {
-      "ItemName": "Air battlestaff",
-      "LowPrice": 8777,
-      "PriceFloor": 8973.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.22
     },
     {
       "ItemName": "Onyx ascension bolts (e)",
@@ -77,6 +70,13 @@
       "PriceFloor": 8676.0,
       "BuyLimit": 11000,
       "pctROI": 1.62
+    },
+    {
+      "ItemName": "Mahogany repair kit",
+      "LowPrice": 1130,
+      "PriceFloor": 1251.0,
+      "BuyLimit": 13000,
+      "pctROI": 9.65
     },
     {
       "ItemName": "Diamond bracelet",
@@ -108,10 +108,10 @@
     },
     {
       "ItemName": "Dragonstone bolts (e)",
-      "LowPrice": 342,
+      "LowPrice": 337,
       "PriceFloor": 396.0,
       "BuyLimit": 11000,
-      "pctROI": 14.91
+      "pctROI": 16.62
     },
     {
       "ItemName": "Emerald bracelet",
@@ -135,11 +135,18 @@
       "pctROI": 2.76
     },
     {
+      "ItemName": "Ruby bracelet",
+      "LowPrice": 1113,
+      "PriceFloor": 1147.0,
+      "BuyLimit": 10000,
+      "pctROI": 2.07
+    },
+    {
       "ItemName": "Ascension bolts",
-      "LowPrice": 97,
+      "LowPrice": 96,
       "PriceFloor": 107.0,
       "BuyLimit": 11000,
-      "pctROI": 9.28
+      "pctROI": 10.42
     }
   ],
   "methodology": "VeryGranular"
