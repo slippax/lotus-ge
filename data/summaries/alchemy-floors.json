@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:15:41.555597+00:00",
+  "updated": "2027-01-01T05:20:54.457900+00:00",
   "items": [
     {
       "ItemName": "Camphor repair kit",
@@ -14,13 +14,6 @@
       "PriceFloor": 1285.0,
       "BuyLimit": 18000,
       "pctROI": 13.46
-    },
-    {
-      "ItemName": "Earth battlestaff",
-      "LowPrice": 8751,
-      "PriceFloor": 8972.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.51
     },
     {
       "ItemName": "Fire battlestaff",
@@ -44,11 +37,18 @@
       "pctROI": 10.43
     },
     {
-      "ItemName": "Air battlestaff",
-      "LowPrice": 8774,
+      "ItemName": "Earth battlestaff",
+      "LowPrice": 8780,
       "PriceFloor": 8972.0,
       "BuyLimit": 18000,
-      "pctROI": 1.24
+      "pctROI": 1.17
+    },
+    {
+      "ItemName": "Air battlestaff",
+      "LowPrice": 8790,
+      "PriceFloor": 8972.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.06
     },
     {
       "ItemName": "Ironwood repair kit",
@@ -122,10 +122,17 @@
     },
     {
       "ItemName": "Ascension bolts",
-      "LowPrice": 88,
+      "LowPrice": 90,
       "PriceFloor": 106.0,
       "BuyLimit": 11000,
-      "pctROI": 19.32
+      "pctROI": 16.67
+    },
+    {
+      "ItemName": "Yew longbow",
+      "LowPrice": 511,
+      "PriceFloor": 525.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.76
     }
   ],
   "methodology": "VeryGranular"
