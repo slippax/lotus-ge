@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:25:39.585372+00:00",
+  "updated": "2027-01-01T03:30:50.985104+00:00",
   "items": [
     {
       "ItemName": "Magic longbow",
@@ -10,24 +10,10 @@
     },
     {
       "ItemName": "Earth battlestaff",
-      "LowPrice": 8754,
+      "LowPrice": 8750,
       "PriceFloor": 8972.0,
       "BuyLimit": 18000,
-      "pctROI": 1.47
-    },
-    {
-      "ItemName": "Fire battlestaff",
-      "LowPrice": 8755,
-      "PriceFloor": 8972.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.46
-    },
-    {
-      "ItemName": "Water battlestaff",
-      "LowPrice": 8764,
-      "PriceFloor": 8972.0,
-      "BuyLimit": 18000,
-      "pctROI": 1.36
+      "pctROI": 1.52
     },
     {
       "ItemName": "Phoenix necklace",
@@ -51,6 +37,13 @@
       "pctROI": 8.5
     },
     {
+      "ItemName": "Fire battlestaff",
+      "LowPrice": 8780,
+      "PriceFloor": 8972.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.17
+    },
+    {
       "ItemName": "Ironwood repair kit",
       "LowPrice": 1996,
       "PriceFloor": 2141.0,
@@ -72,18 +65,25 @@
       "pctROI": 7.75
     },
     {
-      "ItemName": "Rune javelin tips",
-      "LowPrice": 419,
-      "PriceFloor": 567.0,
-      "BuyLimit": 10000,
-      "pctROI": 34.13
-    },
-    {
       "ItemName": "Onyx ascension bolts (e)",
       "LowPrice": 9019,
       "PriceFloor": 9239.0,
       "BuyLimit": 11000,
       "pctROI": 1.42
+    },
+    {
+      "ItemName": "Onyx bolts (e)",
+      "LowPrice": 8461,
+      "PriceFloor": 8675.0,
+      "BuyLimit": 11000,
+      "pctROI": 1.51
+    },
+    {
+      "ItemName": "Rune javelin tips",
+      "LowPrice": 422,
+      "PriceFloor": 567.0,
+      "BuyLimit": 10000,
+      "pctROI": 33.18
     },
     {
       "ItemName": "Dragon javelin tips",
@@ -121,11 +121,18 @@
       "pctROI": 6.91
     },
     {
+      "ItemName": "Yew longbow",
+      "LowPrice": 510,
+      "PriceFloor": 525.0,
+      "BuyLimit": 18000,
+      "pctROI": 1.96
+    },
+    {
       "ItemName": "Ascension bolts",
-      "LowPrice": 96,
+      "LowPrice": 95,
       "PriceFloor": 106.0,
       "BuyLimit": 11000,
-      "pctROI": 9.38
+      "pctROI": 10.53
     }
   ],
   "methodology": "VeryGranular"
