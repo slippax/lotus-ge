@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T01:25:38.031274+00:00",
+  "updated": "2027-01-02T01:30:52.860250+00:00",
   "items": [
     {
       "ItemName": "Nihil shard",
@@ -25,6 +25,19 @@
       "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
       "VolumeConfirmation": "LOW_VOLUME",
       "PotentialBreakoutProfit": 313300.0,
+      "CompressionLevel": "HIGH_COMPRESSION"
+    },
+    {
+      "ItemName": "Repair kit",
+      "CurrentPrice": 69,
+      "BuyLimit": 13000,
+      "DailyRange": 1,
+      "WeeklyRange": 17,
+      "MonthlyRange": 74,
+      "CompressionRatio": 5.88,
+      "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
+      "VolumeConfirmation": "LOW_VOLUME",
+      "PotentialBreakoutProfit": 89700.0,
       "CompressionLevel": "HIGH_COMPRESSION"
     },
     {
@@ -93,19 +106,6 @@
       "CompressionLevel": "HIGH_COMPRESSION"
     },
     {
-      "ItemName": "Uncooked apple pie",
-      "CurrentPrice": 353,
-      "BuyLimit": 13000,
-      "DailyRange": 17,
-      "WeeklyRange": 152,
-      "MonthlyRange": 167,
-      "CompressionRatio": 11.18,
-      "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
-      "VolumeConfirmation": "LOW_VOLUME",
-      "PotentialBreakoutProfit": 458900.0,
-      "CompressionLevel": "HIGH_COMPRESSION"
-    },
-    {
       "ItemName": "Uncooked dragonfruit pie",
       "CurrentPrice": 1446,
       "BuyLimit": 10000,
@@ -132,13 +132,26 @@
       "CompressionLevel": "HIGH_COMPRESSION"
     },
     {
+      "ItemName": "Vodka",
+      "CurrentPrice": 80,
+      "BuyLimit": 13000,
+      "DailyRange": 16,
+      "WeeklyRange": 119,
+      "MonthlyRange": 140,
+      "CompressionRatio": 13.45,
+      "BreakoutDirection": "LOWER_BREAKOUT_IMMINENT",
+      "VolumeConfirmation": "LOW_VOLUME",
+      "PotentialBreakoutProfit": 104000.0,
+      "CompressionLevel": "HIGH_COMPRESSION"
+    },
+    {
       "ItemName": "Ranarr weed",
       "CurrentPrice": 5160,
       "BuyLimit": 11000,
-      "DailyRange": 34,
+      "DailyRange": 37,
       "WeeklyRange": 232,
       "MonthlyRange": 268,
-      "CompressionRatio": 14.66,
+      "CompressionRatio": 15.95,
       "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
       "VolumeConfirmation": "LOW_VOLUME",
       "PotentialBreakoutProfit": 5676000.0,
@@ -146,7 +159,7 @@
     },
     {
       "ItemName": "Dragonstone dragon bolts",
-      "CurrentPrice": 2360,
+      "CurrentPrice": 2362,
       "BuyLimit": 11000,
       "DailyRange": 99,
       "WeeklyRange": 552,
@@ -154,7 +167,7 @@
       "CompressionRatio": 17.93,
       "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
       "VolumeConfirmation": "LOW_VOLUME",
-      "PotentialBreakoutProfit": 2596000.0,
+      "PotentialBreakoutProfit": 2598200.0,
       "CompressionLevel": "HIGH_COMPRESSION"
     },
     {
@@ -181,19 +194,6 @@
       "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
       "VolumeConfirmation": "LOW_VOLUME",
       "PotentialBreakoutProfit": 165600.0,
-      "CompressionLevel": "HIGH_COMPRESSION"
-    },
-    {
-      "ItemName": "Secateurs attachment",
-      "CurrentPrice": 56,
-      "BuyLimit": 10000,
-      "DailyRange": 5,
-      "WeeklyRange": 27,
-      "MonthlyRange": 63,
-      "CompressionRatio": 18.52,
-      "BreakoutDirection": "LOWER_BREAKOUT_IMMINENT",
-      "VolumeConfirmation": "LOW_VOLUME",
-      "PotentialBreakoutProfit": 56000.0,
       "CompressionLevel": "HIGH_COMPRESSION"
     },
     {
@@ -393,7 +393,7 @@
     },
     {
       "ItemName": "Wyrmling bones",
-      "CurrentPrice": 527,
+      "CurrentPrice": 525,
       "BuyLimit": 3000,
       "DailyRange": 36,
       "WeeklyRange": 135,
@@ -401,7 +401,7 @@
       "CompressionRatio": 26.67,
       "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
       "VolumeConfirmation": "LOW_VOLUME",
-      "PotentialBreakoutProfit": 158100.0,
+      "PotentialBreakoutProfit": 157500.0,
       "CompressionLevel": "HIGH_COMPRESSION"
     },
     {
@@ -522,26 +522,13 @@
       "CompressionLevel": "MODERATE_COMPRESSION"
     },
     {
-      "ItemName": "Amethyst broad bolts",
-      "CurrentPrice": 130,
-      "BuyLimit": 11000,
-      "DailyRange": 8,
-      "WeeklyRange": 26,
-      "MonthlyRange": 26,
-      "CompressionRatio": 30.77,
-      "BreakoutDirection": "LOWER_BREAKOUT_IMMINENT",
-      "VolumeConfirmation": "LOW_VOLUME",
-      "PotentialBreakoutProfit": 143000.0,
-      "CompressionLevel": "MODERATE_COMPRESSION"
-    },
-    {
       "ItemName": "Superior dragon bones",
       "CurrentPrice": 20139,
       "BuyLimit": 7500,
-      "DailyRange": 458,
+      "DailyRange": 461,
       "WeeklyRange": 1486,
       "MonthlyRange": 2173,
-      "CompressionRatio": 30.82,
+      "CompressionRatio": 31.02,
       "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
       "VolumeConfirmation": "LOW_VOLUME",
       "PotentialBreakoutProfit": 15104250.0,
@@ -561,19 +548,6 @@
       "CompressionLevel": "MODERATE_COMPRESSION"
     },
     {
-      "ItemName": "Fish crate (marlin)",
-      "CurrentPrice": 36000,
-      "BuyLimit": 250,
-      "DailyRange": 777,
-      "WeeklyRange": 2423,
-      "MonthlyRange": 12906,
-      "CompressionRatio": 32.07,
-      "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
-      "VolumeConfirmation": "LOW_VOLUME",
-      "PotentialBreakoutProfit": 900000.0,
-      "CompressionLevel": "MODERATE_COMPRESSION"
-    },
-    {
       "ItemName": "Stony basalt",
       "CurrentPrice": 1394,
       "BuyLimit": 10000,
@@ -587,16 +561,42 @@
       "CompressionLevel": "MODERATE_COMPRESSION"
     },
     {
+      "ItemName": "Soiled page",
+      "CurrentPrice": 2922,
+      "BuyLimit": 11000,
+      "DailyRange": 142,
+      "WeeklyRange": 426,
+      "MonthlyRange": 634,
+      "CompressionRatio": 33.33,
+      "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
+      "VolumeConfirmation": "LOW_VOLUME",
+      "PotentialBreakoutProfit": 3214200.0,
+      "CompressionLevel": "MODERATE_COMPRESSION"
+    },
+    {
       "ItemName": "Atlatl dart tips",
-      "CurrentPrice": 60,
+      "CurrentPrice": 63,
       "BuyLimit": 10000,
       "DailyRange": 5,
       "WeeklyRange": 15,
       "MonthlyRange": 28,
       "CompressionRatio": 33.33,
-      "BreakoutDirection": "LOWER_BREAKOUT_IMMINENT",
+      "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
       "VolumeConfirmation": "LOW_VOLUME",
-      "PotentialBreakoutProfit": 60000.0,
+      "PotentialBreakoutProfit": 63000.0,
+      "CompressionLevel": "MODERATE_COMPRESSION"
+    },
+    {
+      "ItemName": "Opal bracelet",
+      "CurrentPrice": 673,
+      "BuyLimit": 10000,
+      "DailyRange": 124,
+      "WeeklyRange": 363,
+      "MonthlyRange": 604,
+      "CompressionRatio": 34.16,
+      "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
+      "VolumeConfirmation": "LOW_VOLUME",
+      "PotentialBreakoutProfit": 673000.0,
       "CompressionLevel": "MODERATE_COMPRESSION"
     },
     {
@@ -610,6 +610,19 @@
       "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
       "VolumeConfirmation": "LOW_VOLUME",
       "PotentialBreakoutProfit": 3774100.0,
+      "CompressionLevel": "MODERATE_COMPRESSION"
+    },
+    {
+      "ItemName": "Pillar coral",
+      "CurrentPrice": 2546,
+      "BuyLimit": 13000,
+      "DailyRange": 279,
+      "WeeklyRange": 811,
+      "MonthlyRange": 831,
+      "CompressionRatio": 34.4,
+      "BreakoutDirection": "UPPER_BIAS",
+      "VolumeConfirmation": "LOW_VOLUME",
+      "PotentialBreakoutProfit": 3309800.0,
       "CompressionLevel": "MODERATE_COMPRESSION"
     },
     {
@@ -636,19 +649,6 @@
       "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
       "VolumeConfirmation": "LOW_VOLUME",
       "PotentialBreakoutProfit": 4168000.0,
-      "CompressionLevel": "MODERATE_COMPRESSION"
-    },
-    {
-      "ItemName": "Nihil dust",
-      "CurrentPrice": 3522,
-      "BuyLimit": 11000,
-      "DailyRange": 482,
-      "WeeklyRange": 1353,
-      "MonthlyRange": 1774,
-      "CompressionRatio": 35.62,
-      "BreakoutDirection": "UPPER_BREAKOUT_IMMINENT",
-      "VolumeConfirmation": "LOW_VOLUME",
-      "PotentialBreakoutProfit": 3874200.0,
       "CompressionLevel": "MODERATE_COMPRESSION"
     }
   ],
